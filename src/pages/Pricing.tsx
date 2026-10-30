@@ -44,10 +44,10 @@ const Pricing = () => {
           {pricingData.mainPackages.map((pkg, index) => (
             <motion.div
               key={pkg.name}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1, duration: 0.5 }}
+              transition={{ delay: index * 0.05, duration: 0.45, ease: [0.23, 1, 0.32, 1] }}
               className={`relative flex flex-col h-full bg-surface border ${pkg.isPopular ? 'border-primary/50 shadow-[0_0_40px_-15px_rgba(255,255,255,0.1)]' : 'border-border'} p-8 md:p-10 transition-colors`}
             >
               {pkg.isPopular && (
@@ -61,7 +61,7 @@ const Pricing = () => {
                 <p className="text-muted text-sm leading-relaxed min-h-[40px] mb-6">
                   {pkg.description}
                 </p>
-                <div className="text-4xl md:text-5xl font-bold tracking-tighter text-text flex items-baseline gap-2 flex-wrap">
+                <div className="text-4xl md:text-5xl font-bold tracking-tighter text-text flex items-baseline gap-2 flex-wrap tabular-nums">
                   {pkg.price.replace('+ maintenance', '+')}
                   {pkg.price.includes('maintenance') && (
                     <span className="text-lg text-muted font-medium tracking-normal">maintenance</span>
@@ -91,7 +91,7 @@ const Pricing = () => {
                 href={`https://wa.me/919274277177?text=${encodeURIComponent(`Hi! I am interested in the ${pkg.name} package.`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`w-full py-4 px-6 text-sm font-semibold flex items-center justify-center gap-2 transition-all ${
+                className={`w-full py-4 px-6 text-sm font-semibold flex items-center justify-center gap-2 transition-[background-color,border-color,transform] duration-150 active:scale-[0.97] ${
                   pkg.isPopular 
                     ? 'bg-primary text-black hover:bg-primary-hover' 
                     : 'bg-background border border-border text-text hover:border-muted'
@@ -223,7 +223,10 @@ const Pricing = () => {
               ))}
             </div>
 
-            <a href="/#contact" className="inline-flex py-4 px-8 bg-primary text-black font-semibold text-sm hover:bg-primary-hover transition-colors">
+            <a 
+              href="/#contact" 
+              className="inline-flex py-4 px-8 bg-primary text-black font-semibold text-sm hover:bg-primary-hover transition-[background-color,transform] duration-150 active:scale-[0.97]"
+            >
               Start a Project
             </a>
           </div>

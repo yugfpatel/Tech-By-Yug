@@ -14,10 +14,10 @@ const Projects = () => {
         <div className="flex flex-col gap-12">
           {/* FLAGSHIP PROJECT: APIS AI */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
             className="group grid md:grid-cols-12 gap-8 lg:gap-12 items-start border border-border bg-surface p-8 lg:p-12 relative overflow-hidden"
           >
             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[radial-gradient(circle_at_top_right,_var(--color-border)_0%,_transparent_70%)] opacity-30 pointer-events-none" />
@@ -34,7 +34,7 @@ const Projects = () => {
               
               <Link 
                 to="/projects"
-                className="mt-4 inline-flex items-center gap-3 text-sm font-semibold px-6 py-3 bg-primary text-black hover:bg-primary-hover transition-colors rounded-none"
+                className="mt-4 inline-flex items-center gap-3 text-sm font-semibold px-6 py-3 bg-primary text-black hover:bg-primary-hover transition-[background-color,transform] duration-150 active:scale-[0.97] rounded-none"
               >
                 View Case Study
                 <ArrowUpRight size={18} />

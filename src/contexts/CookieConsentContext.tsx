@@ -84,9 +84,10 @@ export const CookieProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       <AnimatePresence>
         {isBannerVisible && !isSettingsOpen && (
           <motion.div
-            initial={{ y: 100, opacity: 0 }}
+            initial={{ y: 80, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            exit={{ y: 100, opacity: 0 }}
+            exit={{ y: 80, opacity: 0 }}
+            transition={{ duration: 0.24, ease: [0.23, 1, 0.32, 1] }}
             className="fixed bottom-0 left-0 right-0 z-50 p-4 md:p-6"
           >
             <div className="container mx-auto max-w-6xl">
@@ -98,13 +99,13 @@ export const CookieProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
-                  <button onClick={openSettings} className="px-5 py-2.5 bg-background border border-border text-sm font-medium text-text hover:border-muted transition-colors whitespace-nowrap">
+                  <button onClick={openSettings} className="px-5 py-2.5 bg-background border border-border text-sm font-medium text-text hover:border-muted transition-[border-color,transform] duration-150 active:scale-[0.97] whitespace-nowrap">
                     Manage Preferences
                   </button>
-                  <button onClick={handleRejectNonEssential} className="px-5 py-2.5 bg-background border border-border text-sm font-medium text-text hover:border-muted transition-colors whitespace-nowrap">
+                  <button onClick={handleRejectNonEssential} className="px-5 py-2.5 bg-background border border-border text-sm font-medium text-text hover:border-muted transition-[border-color,transform] duration-150 active:scale-[0.97] whitespace-nowrap">
                     Reject Non-Essential
                   </button>
-                  <button onClick={handleAcceptAll} className="px-5 py-2.5 bg-primary text-black text-sm font-semibold hover:bg-primary-hover transition-colors whitespace-nowrap">
+                  <button onClick={handleAcceptAll} className="px-5 py-2.5 bg-primary text-black text-sm font-semibold hover:bg-primary-hover transition-[background-color,transform] duration-150 active:scale-[0.97] whitespace-nowrap">
                     Accept All
                   </button>
                 </div>
@@ -122,13 +123,15 @@ export const CookieProvider: React.FC<{ children: React.ReactNode }> = ({ childr
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
+              transition={{ duration: 0.2, ease: [0.23, 1, 0.32, 1] }}
               className="absolute inset-0 bg-background/80 backdrop-blur-sm"
               onClick={() => setIsSettingsOpen(false)}
             />
             <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 0, scale: 0.96 }}
               animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
+              exit={{ opacity: 0, scale: 0.96 }}
+              transition={{ duration: 0.2, ease: [0.23, 1, 0.32, 1] }}
               className="bg-surface border border-border w-full max-w-lg relative z-10 flex flex-col max-h-[90vh]"
             >
               <div className="p-6 border-b border-border flex justify-between items-center">
@@ -164,10 +167,10 @@ export const CookieProvider: React.FC<{ children: React.ReactNode }> = ({ childr
               </div>
 
               <div className="p-6 border-t border-border flex flex-col sm:flex-row gap-3">
-                <button onClick={handleSaveSettings} className="flex-1 px-5 py-3 bg-background border border-border text-sm font-medium text-text hover:border-muted transition-colors">
+                <button onClick={handleSaveSettings} className="flex-1 px-5 py-3 bg-background border border-border text-sm font-medium text-text hover:border-muted transition-[border-color,transform] duration-150 active:scale-[0.97]">
                   Save Preferences
                 </button>
-                <button onClick={handleAcceptAll} className="flex-1 px-5 py-3 bg-primary text-black text-sm font-semibold hover:bg-primary-hover transition-colors">
+                <button onClick={handleAcceptAll} className="flex-1 px-5 py-3 bg-primary text-black text-sm font-semibold hover:bg-primary-hover transition-[background-color,transform] duration-150 active:scale-[0.97]">
                   Accept All
                 </button>
               </div>

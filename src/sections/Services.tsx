@@ -45,14 +45,14 @@ const Services = () => {
           {services.map((service, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ delay: index * 0.05, duration: 0.45, ease: [0.23, 1, 0.32, 1] }}
               className="group"
             >
-              <div className="pb-6 border-b border-border mb-6 group-hover:border-primary/30 transition-colors duration-300">
-                <span className="text-sm font-mono text-muted mb-4 block">0{index + 1}</span>
+              <div className="pb-6 border-b border-border mb-6 group-hover:border-primary/40 transition-colors duration-200">
+                <span className="text-sm font-mono text-muted mb-4 block tabular-nums">0{index + 1}</span>
                 <h3 className="text-2xl font-semibold tracking-tight text-text">{service.title}</h3>
               </div>
               <p className="text-muted leading-relaxed text-[15px]">
@@ -65,7 +65,7 @@ const Services = () => {
         <div className="mt-20 flex justify-center">
           <a 
             href="/pricing"
-            className="inline-flex items-center gap-3 px-8 py-4 bg-transparent hover:bg-surface border border-border text-text text-sm font-semibold transition-all rounded-full"
+            className="inline-flex items-center gap-3 px-8 py-4 bg-transparent hover:bg-surface border border-border text-text text-sm font-semibold transition-[background-color,border-color,transform] duration-150 active:scale-[0.97] rounded-full"
           >
             View Pricing Packages
           </a>

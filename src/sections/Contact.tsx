@@ -102,7 +102,7 @@ const Contact = () => {
                       name="name"
                       value={formData.name}
                       onChange={handleChange}
-                      className={`w-full bg-background border-b ${errors.name ? 'border-red-500' : 'border-border'} px-0 py-3 text-text focus:outline-none focus:border-text transition-colors`}
+                      className={`w-full bg-background border-b ${errors.name ? 'border-red-500' : 'border-border'} px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors`}
                       placeholder="John Doe"
                     />
                   </div>
@@ -114,7 +114,7 @@ const Contact = () => {
                       name="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className={`w-full bg-background border-b ${errors.email ? 'border-red-500' : 'border-border'} px-0 py-3 text-text focus:outline-none focus:border-text transition-colors`}
+                      className={`w-full bg-background border-b ${errors.email ? 'border-red-500' : 'border-border'} px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors`}
                       placeholder="john@example.com"
                     />
                   </div>
@@ -129,7 +129,7 @@ const Contact = () => {
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="w-full bg-background border-b border-border px-0 py-3 text-text focus:outline-none focus:border-text transition-colors"
+                      className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors"
                       placeholder="+1 (555) 000-0000"
                     />
                   </div>
@@ -141,7 +141,7 @@ const Contact = () => {
                       name="company"
                       value={formData.company}
                       onChange={handleChange}
-                      className="w-full bg-background border-b border-border px-0 py-3 text-text focus:outline-none focus:border-text transition-colors"
+                      className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors"
                       placeholder="Company Name"
                     />
                   </div>
@@ -154,7 +154,7 @@ const Contact = () => {
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
-                    className={`w-full bg-background border-b ${errors.service ? 'border-red-500' : 'border-border'} px-0 py-3 text-text focus:outline-none focus:border-text transition-colors appearance-none rounded-none`}
+                    className={`w-full bg-background border-b ${errors.service ? 'border-red-500' : 'border-border'} px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors appearance-none rounded-none cursor-pointer`}
                   >
                     <option value="" disabled>Select a service</option>
                     <option value="AI & Automation">AI & Automation</option>
@@ -175,7 +175,7 @@ const Contact = () => {
                     value={formData.description}
                     onChange={handleChange}
                     rows={4}
-                    className={`w-full bg-background border-b ${errors.description ? 'border-red-500' : 'border-border'} px-0 py-3 text-text focus:outline-none focus:border-text transition-colors resize-none`}
+                    className={`w-full bg-background border-b ${errors.description ? 'border-red-500' : 'border-border'} px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors resize-none`}
                     placeholder="Tell us about your project, goals, and timeline..."
                   />
                 </div>
@@ -187,7 +187,7 @@ const Contact = () => {
                     name="budget"
                     value={formData.budget}
                     onChange={handleChange}
-                    className="w-full bg-background border-b border-border px-0 py-3 text-text focus:outline-none focus:border-text transition-colors appearance-none rounded-none"
+                    className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors appearance-none rounded-none cursor-pointer"
                   >
                     <option value="" disabled>Select a budget range</option>
                     <option value="< $5k">Less than $5,000</option>
@@ -200,10 +200,10 @@ const Contact = () => {
                 <div className="pt-6">
                   <button
                     type="submit"
-                    className="group flex items-center gap-3 text-lg font-medium text-text hover:text-muted transition-colors mb-4"
+                    className="group flex items-center gap-3 text-lg font-medium text-text hover:text-muted transition-[color,transform] duration-150 active:scale-[0.98] mb-4"
                   >
                     Send Project Inquiry
-                    <span className="p-3 rounded-full bg-primary text-black group-hover:scale-105 transition-transform">
+                    <span className="p-3 rounded-full bg-primary text-black group-hover:scale-105 group-active:scale-95 transition-transform duration-150">
                       <ArrowRight size={18} />
                     </span>
                   </button>
