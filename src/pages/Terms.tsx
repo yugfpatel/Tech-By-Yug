@@ -134,13 +134,6 @@ const Terms = () => {
             </section>
           </div>
         </div>
-
-        {/* Developer note - not visible to general users in an alarming way */}
-        <div className="mt-32 pt-8 border-t border-border opacity-30 hover:opacity-100 transition-opacity">
-          <p className="text-xs font-mono text-muted">
-            // Developer Note: Legal text should be reviewed by a qualified professional before relying on it for commercial operations or international users.
-          </p>
-        </div>
       </div>
     </div>
   );

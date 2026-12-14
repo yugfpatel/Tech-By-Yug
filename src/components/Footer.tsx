@@ -1,6 +1,8 @@
 import React from 'react';
-import { ArrowUpRight, Link, Mail, Camera } from 'lucide-react';
+import { Mail, MessageSquare } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useCookieConsent } from '../contexts/CookieConsentContext';
+import { legalConfig } from '../data/legal';
 
 const Footer = () => {
   const { openSettings } = useCookieConsent();
@@ -15,14 +17,21 @@ const Footer = () => {
               Technology. Built for Business.
             </p>
             <div className="flex items-center gap-4">
-              <a href="#" className="w-12 h-12 flex items-center justify-center text-muted hover:text-text border border-border hover:border-text transition-colors">
-                <Link size={20} strokeWidth={1.5} />
-              </a>
-              <a href="#" className="w-12 h-12 flex items-center justify-center text-muted hover:text-text border border-border hover:border-text transition-colors">
+              <a
+                href={`mailto:${legalConfig.contactEmail}`}
+                aria-label="Email Tech By Yug"
+                className="w-12 h-12 flex items-center justify-center text-muted hover:text-text border border-border hover:border-text transition-colors"
+              >
                 <Mail size={20} strokeWidth={1.5} />
               </a>
-              <a href="#" className="w-12 h-12 flex items-center justify-center text-muted hover:text-text border border-border hover:border-text transition-colors">
-                <Camera size={20} strokeWidth={1.5} />
+              <a
+                href="https://wa.me/919274277177"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Message Tech By Yug on WhatsApp"
+                className="w-12 h-12 flex items-center justify-center text-muted hover:text-text border border-border hover:border-text transition-colors"
+              >
+                <MessageSquare size={20} strokeWidth={1.5} />
               </a>
             </div>
           </div>
@@ -31,8 +40,8 @@ const Footer = () => {
             <h4 className="text-text font-medium mb-6">Contact</h4>
             <ul className="space-y-4 text-muted">
               <li>
-                <a href="mailto:yugfpatel@gmail.com" className="hover:text-text transition-colors">
-                  yugfpatel@gmail.com
+                <a href={`mailto:${legalConfig.contactEmail}`} className="hover:text-text transition-colors">
+                  {legalConfig.contactEmail}
                 </a>
               </li>
               <li>
@@ -48,19 +57,19 @@ const Footer = () => {
             <h4 className="text-text font-medium mb-6">Legal</h4>
             <ul className="space-y-4 text-muted">
               <li>
-                <a href="/terms" className="hover:text-text transition-colors">Terms & Conditions</a>
+                <Link to="/terms" className="hover:text-text transition-colors">Terms & Conditions</Link>
               </li>
               <li>
-                <a href="/privacy" className="hover:text-text transition-colors">Privacy Policy</a>
+                <Link to="/privacy" className="hover:text-text transition-colors">Privacy Policy</Link>
               </li>
               <li>
-                <a href="/data-protection" className="hover:text-text transition-colors">Data Protection Policy</a>
+                <Link to="/data-protection" className="hover:text-text transition-colors">Data Protection Policy</Link>
               </li>
               <li>
-                <a href="/cookies" className="hover:text-text transition-colors">Cookie Policy</a>
+                <Link to="/cookies" className="hover:text-text transition-colors">Cookie Policy</Link>
               </li>
               <li>
-                <button onClick={openSettings} className="hover:text-text transition-colors">Cookie Settings</button>
+                <button type="button" onClick={openSettings} className="hover:text-text transition-colors">Cookie Settings</button>
               </li>
             </ul>
           </div>

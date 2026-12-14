@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Environment, Float, PresentationControls, MeshTransmissionMaterial } from '@react-three/drei';
 import * as THREE from 'three';
+import { ErrorBoundary } from './ErrorBoundary';
 
 const PremiumShape = () => {
   const meshRef = useRef<THREE.Mesh>(null);
@@ -56,21 +57,23 @@ const PremiumShape = () => {
 
 export const Scene = () => {
   return (
-    <div className="absolute inset-0 -z-10 h-full w-full opacity-80 mix-blend-screen">
-      <Canvas camera={{ position: [0, 0, 7], fov: 45 }} gl={{ preserveDrawingBuffer: true, antialias: true, alpha: true }}>
-        <ambientLight intensity={0.2} />
-        <spotLight position={[10, 10, 10]} angle={0.15} penumbra={1} intensity={2} color="#ffffff" />
-        <pointLight position={[-10, -10, -10]} intensity={1} color="#333333" />
-        <PresentationControls
-          global
-          rotation={[0, -Math.PI / 4, 0]}
-          polar={[-Math.PI / 3, Math.PI / 3]}
-          azimuth={[-Math.PI / 1.4, Math.PI / 2]}
-        >
-          <PremiumShape />
-        </PresentationControls>
-        <Environment preset="city" />
-      </Canvas>
-    </div>
+    <ErrorBoundary fallback={<div className="absolute inset-0 -z-10 h-full w-full" aria-hidden="true" />}>
+      <div className="absolute inset-0 -z-10 h-full w-full opacity-80 mix-blend-screen">
+        <Canvas camera={{ position: [0, 0, 7], fov: 45 }} gl={{ preserveDrawingBuffer: true, antialias: true, alpha: true }}>
+          <ambientLight intensity={0.2} />
+          <spotLight position={[10, 10, 10]} angle={0.15} penumbra={1} intensity={2} color="#ffffff" />
+          <pointLight position={[-10, -10, -10]} intensity={1} color="#333333" />
+          <PresentationControls
+            global
+            rotation={[0, -Math.PI / 4, 0]}
+            polar={[-Math.PI / 3, Math.PI / 3]}
+            azimuth={[-Math.PI / 1.4, Math.PI / 2]}
+          >
+            <PremiumShape />
+          </PresentationControls>
+          <Environment preset="city" />
+        </Canvas>
+      </div>
+    </ErrorBoundary>
   );
 };
