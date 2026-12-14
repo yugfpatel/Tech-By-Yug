@@ -40,7 +40,7 @@ const About = () => {
             <img 
               src="/yug-patel.jpg" 
               alt="Yug Patel, Founder of Tech By Yug" 
-              className="absolute inset-0 w-full h-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-700"
+              className="absolute inset-0 w-full h-full object-cover object-top [@media(hover:hover)_and_(pointer:fine)]:grayscale [@media(hover:hover)_and_(pointer:fine)]:hover:grayscale-0 transition-all duration-700"
             />
             <div className="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-colors duration-700 pointer-events-none" />
           </motion.div>

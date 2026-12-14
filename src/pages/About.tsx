@@ -187,7 +187,7 @@ const About = () => {
               <img
                 src="/yug-patel.jpg"
                 alt="Yug Patel, Founder of Tech By Yug"
-                className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover object-top [@media(hover:hover)_and_(pointer:fine)]:grayscale [@media(hover:hover)_and_(pointer:fine)]:group-hover:grayscale-0 transition-all duration-700"
               />
             </div>
           </div>
