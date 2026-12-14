@@ -26,8 +26,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="Tech By Yug | Technology. Built for Business."
-        description="Tech By Yug builds AI solutions, custom software, websites, mobile applications and business automation systems."
+        title="Tech By Yug | AI Automation, Web & Software Agency in Surat"
+        description="Tech By Yug is an AI automation, software development, and web development agency in Surat, Gujarat. Projects delivered within a week with lifetime support."
         path="/"
       />
       <Hero />

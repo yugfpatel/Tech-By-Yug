@@ -61,8 +61,8 @@ const Pricing = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20">
       <SEO
-        title="Pricing | Tech By Yug"
-        description="Simple starting packages in INR for websites, custom software, AI automation, and mobile apps, with lifetime support included on every project."
+        title="Pricing | Websites, Software & AI Automation Under ₹25,000 | Tech By Yug"
+        description="Transparent starting packages in INR from ₹4,999 to ₹21,999+ for websites, custom software, AI automation, and mobile apps, with lifetime support included."
         path="/pricing"
         breadcrumbs={breadcrumbs}
       />
