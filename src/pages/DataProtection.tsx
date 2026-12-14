@@ -16,7 +16,7 @@ const DataProtection = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20">
       <SEO
-        title="Data Protection Policy — Tech By Yug"
+        title="Data Protection Policy | Tech By Yug"
         description="Details on how Tech By Yug safeguards personal data and complies with the Digital Personal Data Protection (DPDP) Act."
         path="/data-protection"
         breadcrumbs={breadcrumbs}

@@ -147,19 +147,19 @@ export const CaseStudy = ({ project }: { project: any }) => {
             <h3 className="text-sm font-mono text-muted uppercase tracking-widest mb-8">Case Study</h3>
             <div className="grid sm:grid-cols-2 gap-12">
               <div>
-                <span className="text-muted font-mono text-sm mb-2 block">01 — Challenge</span>
+                <span className="text-muted font-mono text-sm mb-2 block">01. Challenge</span>
                 <p className="text-text text-lg">{project.caseStudy.challenge}</p>
               </div>
               <div>
-                <span className="text-muted font-mono text-sm mb-2 block">02 — Approach</span>
+                <span className="text-muted font-mono text-sm mb-2 block">02. Approach</span>
                 <p className="text-text text-lg">{project.caseStudy.approach}</p>
               </div>
               <div>
-                <span className="text-muted font-mono text-sm mb-2 block">03 — Technology</span>
+                <span className="text-muted font-mono text-sm mb-2 block">03. Technology</span>
                 <p className="text-text text-lg">{project.caseStudy.technology}</p>
               </div>
               <div>
-                <span className="text-muted font-mono text-sm mb-2 block">04 — Result</span>
+                <span className="text-muted font-mono text-sm mb-2 block">04. Result</span>
                 <p className="text-text text-lg">{project.caseStudy.result}</p>
               </div>
             </div>

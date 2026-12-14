@@ -299,8 +299,8 @@ const Contact = () => {
                   >
                     <option value="" disabled>Select a budget range (INR)</option>
                     <option value="Under ₹15,000">Under ₹15,000</option>
-                    <option value="₹15,000 - ₹35,000">₹15,000 – ₹35,000</option>
-                    <option value="₹35,000 - ₹75,000">₹35,000 – ₹75,000</option>
+                    <option value="₹15,000 to ₹35,000">₹15,000 to ₹35,000</option>
+                    <option value="₹35,000 to ₹75,000">₹35,000 to ₹75,000</option>
                     <option value="₹75,000+">₹75,000+</option>
                   </select>
                 </div>

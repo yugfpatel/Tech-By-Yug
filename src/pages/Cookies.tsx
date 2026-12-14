@@ -18,7 +18,7 @@ const CookiesPage = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20">
       <SEO
-        title="Cookie Policy — Tech By Yug"
+        title="Cookie Policy | Tech By Yug"
         description="Understand how Tech By Yug uses essential and optional analytics cookies and how you can manage your preferences."
         path="/cookies"
         breadcrumbs={breadcrumbs}

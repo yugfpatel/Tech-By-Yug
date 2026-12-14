@@ -12,7 +12,7 @@ const principles = [
   },
   {
     title: 'AI When It Makes Sense',
-    description: 'We use AI where it creates genuine business value—not simply because AI is trending.'
+    description: 'We use AI where it solves a real problem and saves time for your team.'
   },
   {
     title: 'Built to Grow',

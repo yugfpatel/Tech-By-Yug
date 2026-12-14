@@ -7,7 +7,7 @@ const NotFound = () => {
   return (
     <div className="min-h-[75vh] flex items-center justify-center px-6 pt-36 pb-24">
       <SEO
-        title="Page Not Found — Tech By Yug"
+        title="Page Not Found | Tech By Yug"
         description="The page you requested could not be found on Tech By Yug."
         path="/404"
         noindex

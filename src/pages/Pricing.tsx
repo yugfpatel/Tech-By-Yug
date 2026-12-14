@@ -13,43 +13,35 @@ const WHATSAPP_BASE = 'https://wa.me/919274277177';
 
 const mainPackageRows = [
   {
-    feature: 'Pages & Design',
-    starter: '3–5 responsive pages, custom UI',
-    growth: '6–12 pages, custom design system',
+    feature: 'Pages and Design',
+    starter: '3 to 5 responsive pages, custom UI',
+    growth: '6 to 12 pages, custom design system',
     custom: 'Custom web or mobile architecture',
   },
   {
-    feature: 'Database & Admin',
-    starter: 'Contact/enquiry form',
-    growth: 'Database + admin/content management',
-    custom: 'Custom backend, database & user roles',
+    feature: 'Database and Admin',
+    starter: 'Contact and enquiry form',
+    growth: 'Database with admin and content management',
+    custom: 'Custom backend, database, and user roles',
   },
   {
-    feature: 'Integrations & AI',
-    starter: 'WhatsApp, Google Maps & social links',
-    growth: 'APIs, booking, notifications & basic automation',
-    custom: 'AI integration, payments & advanced APIs',
+    feature: 'Integrations and AI',
+    starter: 'WhatsApp, Google Maps, and social links',
+    growth: 'APIs, booking, notifications, and basic automation',
+    custom: 'AI integration, payments, and advanced APIs',
   },
   {
-    feature: 'Visibility & Data',
+    feature: 'Visibility and Data',
     starter: 'Basic SEO setup',
-    growth: 'Analytics, lead capture & basic dashboard',
-    custom: 'Custom dashboards & cloud deployment',
+    growth: 'Analytics, lead capture, and basic dashboard',
+    custom: 'Custom dashboards and cloud deployment',
   },
   {
-    feature: 'Post-Launch Support',
-    starter: '7 days support',
-    growth: '30 days support',
-    custom: 'Tailored SLA & ongoing maintenance',
+    feature: 'Support',
+    starter: 'Lifetime support included',
+    growth: 'Lifetime support included',
+    custom: 'Lifetime support included',
   },
-];
-
-const maintenanceRows = [
-  { feature: 'Bug fixes & minor updates', care: 'Included', business: 'Included', dedicated: 'Included' },
-  { feature: 'Monitoring', care: 'Basic monitoring', business: 'Performance monitoring', dedicated: 'Infrastructure monitoring' },
-  { feature: 'Content updates & backups', care: '—', business: 'Included', dedicated: 'Included' },
-  { feature: 'Small feature changes', care: '—', business: 'Included', dedicated: 'Continuous improvements' },
-  { feature: 'Technical support', care: 'Basic support', business: 'Priority support', dedicated: 'Priority response & advanced support' },
 ];
 
 const specializedServices = [
@@ -69,8 +61,8 @@ const Pricing = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20">
       <SEO
-        title="Pricing — Tech By Yug"
-        description="Transparent starting packages and comparison tables for custom websites, web applications, AI automation, mobile apps, and ongoing maintenance."
+        title="Pricing | Tech By Yug"
+        description="Simple starting packages in INR for websites, custom software, AI automation, and mobile apps, with lifetime support included on every project."
         path="/pricing"
         breadcrumbs={breadcrumbs}
       />
@@ -80,18 +72,15 @@ const Pricing = () => {
 
       {/* 1. PRICING HERO */}
       <section className="container mx-auto px-6 mb-20 text-center max-w-3xl">
-        <span className="text-xs font-mono text-primary border border-border bg-surface px-3 py-1 uppercase tracking-widest mb-6 inline-block">
-          Premium technology. Startup-friendly pricing.
-        </span>
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-6 text-text">
           Simple Pricing. <br />
-          <span className="text-muted">Serious Technology.</span>
+          <span className="text-muted">Lifetime Support Included.</span>
         </h1>
         <p className="text-lg md:text-xl text-muted leading-relaxed mb-4">
-          Powerful digital solutions without the traditional agency price tag.
+          Every project built with Tech By Yug includes lifetime support, monitoring, content updates, and small feature changes with no monthly maintenance fees.
         </p>
         <p className="text-sm text-muted/70">
-          * All prices are starting prices in INR and may vary based on scope, complexity, integrations, and timeline.
+          * All prices are starting prices in INR and depend on scope, integrations, and timeline.
         </p>
       </section>
 
@@ -132,11 +121,8 @@ const Pricing = () => {
                 {pricingData.mainPackages.map((pkg) => (
                   <td key={pkg.name} className="p-4 md:p-5">
                     <div className="text-xl md:text-2xl font-bold tracking-tight text-text tabular-nums">
-                      {pkg.price.replace('+ maintenance', '+')}
+                      {pkg.price}
                     </div>
-                    {pkg.price.includes('maintenance') && (
-                      <div className="text-xs text-muted mt-0.5">+ optional maintenance</div>
-                    )}
                   </td>
                 ))}
               </tr>
@@ -185,7 +171,7 @@ const Pricing = () => {
       <section className="container mx-auto px-6 mb-24">
         <div className="mb-8">
           <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-text mb-2">
-            AI, Automation &amp; Mobile Development
+            AI, Automation and Mobile Development
           </h2>
           <p className="text-sm md:text-base text-muted">
             Add intelligence, workflow automation, or cross-platform mobile apps to your business.
@@ -209,8 +195,7 @@ const Pricing = () => {
                     {service.name}
                   </th>
                   <td className="p-4 md:p-5 text-text font-bold tabular-nums whitespace-nowrap align-top">
-                    {service.price.replace('+ maintenance', '+')}
-                    <span className="block text-xs font-normal text-muted">+ optional maintenance</span>
+                    {service.price}
                   </td>
                   <td className="p-4 md:p-5 text-muted leading-relaxed align-top">
                     {service.description}
@@ -235,49 +220,21 @@ const Pricing = () => {
         </p>
       </section>
 
-      {/* 4. KEEP IT RUNNING — MAINTENANCE COMPARISON TABLE */}
-      <section className="container mx-auto px-6 mb-24 border-t border-border pt-20">
-        <div className="mb-8">
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-2">Keep It Running.</h2>
-          <p className="text-base md:text-lg text-muted">Optional ongoing support after your project launches.</p>
+      {/* 4. LIFETIME SUPPORT USP */}
+      <section className="container mx-auto px-6 mb-24 border-t border-border pt-16">
+        <div className="max-w-3xl">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-4">
+            Lifetime Support on Every Project
+          </h2>
+          <p className="text-base md:text-lg text-muted leading-relaxed mb-6">
+            We do not charge monthly maintenance plans. Any project built with Tech By Yug receives equal, ongoing lifetime support at no extra cost:
+          </p>
+          <ul className="list-disc pl-5 space-y-2.5 text-sm md:text-base text-text">
+            {pricingData.lifetimeSupport.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
         </div>
-
-        <div className="overflow-x-auto border border-border bg-surface">
-          <table className="w-full min-w-[600px] text-left border-collapse">
-            <thead>
-              <tr className="border-b border-border bg-background/60">
-                <th scope="col" className="p-4 md:p-5 text-xs font-mono uppercase tracking-wider text-muted w-1/3">
-                  Support Plan
-                </th>
-                {pricingData.maintenance.map((plan) => (
-                  <th key={plan.name} scope="col" className="p-4 md:p-5 align-top">
-                    <div className="text-sm font-mono uppercase tracking-widest text-text mb-1">
-                      {plan.name}
-                    </div>
-                    <div className="text-lg md:text-xl font-bold text-primary tabular-nums whitespace-nowrap">
-                      {plan.price}
-                    </div>
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-border text-sm">
-              {maintenanceRows.map((row) => (
-                <tr key={row.feature} className="hover:bg-background/20 transition-colors">
-                  <th scope="row" className="p-4 md:p-5 font-medium text-text">
-                    {row.feature}
-                  </th>
-                  <td className="p-4 md:p-5 text-muted">{row.care}</td>
-                  <td className="p-4 md:p-5 text-muted">{row.business}</td>
-                  <td className="p-4 md:p-5 text-text">{row.dedicated}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="mt-4 text-xs text-muted/70">
-          * Monthly plans are optional unless included in a project agreement.
-        </p>
       </section>
 
       {/* 5. PROCESS & THIRD-PARTY EXCLUSIONS */}
@@ -286,7 +243,7 @@ const Pricing = () => {
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-text mb-4">Need Something Different?</h2>
             <p className="text-muted mb-6 leading-relaxed">
-              Tell us what you're trying to build. We'll understand the requirement, define the scope, and provide a custom quotation.
+              Tell us what you are trying to build. We will understand the requirement, define the scope, and provide a custom quotation.
             </p>
 
             <ul className="space-y-4 mb-8 text-sm">
@@ -310,7 +267,7 @@ const Pricing = () => {
           </div>
 
           <div>
-            <h2 className="text-2xl font-bold tracking-tight text-text mb-4">What's not included by default?</h2>
+            <h2 className="text-2xl font-bold tracking-tight text-text mb-4">What is not included by default?</h2>
             <p className="text-muted mb-6 leading-relaxed">
               Unless specifically included in the quotation, the following third-party items may be billed separately:
             </p>

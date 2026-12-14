@@ -23,7 +23,7 @@ const Portfolio = () => {
   return (
     <>
       <SEO
-        title="Projects & Case Studies — Tech By Yug"
+        title="Projects & Case Studies | Tech By Yug"
         description="Explore Tech By Yug case studies including APIS AI, an AI-powered business automation and connected operations platform."
         path="/projects"
         breadcrumbs={breadcrumbs}

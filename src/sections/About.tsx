@@ -22,7 +22,7 @@ const About = () => {
               Tech By Yug is a technology company focused on building practical software, AI solutions and digital systems that solve real business problems.
             </p>
             <p className="text-muted text-xl leading-relaxed mb-10">
-              We believe technology should make businesses simpler, smarter and more capable—not more complicated.
+              We build practical technology that makes businesses simpler, smarter, and easier to run, backed by lifetime support on every project.
             </p>
             
             <Link 

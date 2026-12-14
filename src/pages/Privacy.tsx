@@ -16,7 +16,7 @@ const Privacy = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20">
       <SEO
-        title="Privacy Policy — Tech By Yug"
+        title="Privacy Policy | Tech By Yug"
         description="Learn how Tech By Yug collects, uses, and protects your personal information in accordance with DPDP compliance."
         path="/privacy"
         breadcrumbs={breadcrumbs}

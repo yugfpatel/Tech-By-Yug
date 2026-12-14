@@ -16,7 +16,7 @@ const Terms = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20">
       <SEO
-        title="Terms & Conditions — Tech By Yug"
+        title="Terms & Conditions | Tech By Yug"
         description="Read the Terms & Conditions governing the use of the Tech By Yug website and technology services."
         path="/terms"
         breadcrumbs={breadcrumbs}
