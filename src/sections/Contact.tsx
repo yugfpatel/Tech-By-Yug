@@ -297,11 +297,11 @@ const Contact = () => {
                     onChange={handleChange}
                     className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors appearance-none rounded-none cursor-pointer"
                   >
-                    <option value="" disabled>Select a budget range</option>
-                    <option value="< $5k">Less than $5,000</option>
-                    <option value="$5k - $10k">$5,000 - $10,000</option>
-                    <option value="$10k - $25k">$10,000 - $25,000</option>
-                    <option value="$25k+">$25,000+</option>
+                    <option value="" disabled>Select a budget range (INR)</option>
+                    <option value="Under ₹15,000">Under ₹15,000</option>
+                    <option value="₹15,000 - ₹35,000">₹15,000 – ₹35,000</option>
+                    <option value="₹35,000 - ₹75,000">₹35,000 – ₹75,000</option>
+                    <option value="₹75,000+">₹75,000+</option>
                   </select>
                 </div>
 
