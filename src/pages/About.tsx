@@ -26,8 +26,8 @@ const About = () => {
   return (
     <div className="bg-background min-h-screen pt-32 pb-20 overflow-hidden">
       <SEO
-        title="About Tech By Yug | Technology. Built With Purpose."
-        description="Tech By Yug builds custom websites, software, AI automation, and mobile apps for businesses, with lifetime support included on every project."
+        title="About Tech By Yug | AI Automation and Software Agency in Surat"
+        description="Tech By Yug is a Surat-based technology agency led by Founder, CEO and CTO Yug Patel, delivering websites, software, and AI automation within a week with lifetime support."
         path="/about"
         breadcrumbs={breadcrumbs}
       />
@@ -40,17 +40,17 @@ const About = () => {
         <div className="max-w-3xl">
           <motion.div initial="hidden" animate="visible" variants={fadeInUp}>
             <span className="text-xs font-mono text-muted uppercase tracking-widest mb-6 inline-block">
-              ABOUT TECH BY YUG
+              SURAT, GUJARAT
             </span>
             <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-8 text-text leading-[1.08]">
               Technology.<br />
-              <span className="text-muted">Built With Purpose.</span>
+              <span className="text-muted">Delivered Fast.</span>
             </h1>
             <p className="text-xl text-text leading-relaxed mb-6 font-medium">
-              Tech By Yug is an independent software and AI engineering studio that builds custom websites, business software, and automation systems.
+              Tech By Yug is a technology agency based in Surat, Gujarat. We provide AI automation, software development, web development, websites, and custom AI solutions for businesses.
             </p>
             <p className="text-lg text-muted leading-relaxed mb-10">
-              Every project is designed around how your team works, priced clearly in INR, and backed by lifetime support at no monthly fee.
+              Our team delivers client projects within a week and provides lifetime support on everything we build, including updates, monitoring, and small feature changes at no monthly fee.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link to="/#contact" className="px-8 py-4 bg-primary text-black font-semibold hover:bg-primary-hover transition-colors">
@@ -64,33 +64,46 @@ const About = () => {
         </div>
       </section>
 
-      {/* 2. HOW WE WORK */}
+      {/* 2. OUR TEAM & DEPARTMENTS */}
       <section className="py-20 bg-surface border-y border-border mb-24">
         <div className="container mx-auto px-6 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-6">
-            How We Work
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-4">
+            How Our Team Works
           </h2>
-          <p className="text-muted leading-relaxed mb-8">
-            We keep software projects straightforward from the first call through launch and beyond:
+          <p className="text-muted leading-relaxed mb-10">
+            Tech By Yug operates with dedicated departments working together on every client project so nothing gets delayed or overlooked:
           </p>
           <ul className="list-disc pl-5 space-y-4 text-muted leading-relaxed">
             <li>
-              <strong className="text-text">Clear scoping:</strong> We map out your workflow, required features, and timeline before writing code.
+              <strong className="text-text">Technology Department:</strong> Handles software engineering, websites, web applications, AI automation, databases, and integrations.
             </li>
             <li>
-              <strong className="text-text">Direct engineering:</strong> You work directly with the builder of your system from start to finish.
+              <strong className="text-text">Execution Department:</strong> Manages scoping, testing, deployment, 1-week delivery timelines, and ongoing lifetime support.
             </li>
             <li>
-              <strong className="text-text">Full ownership:</strong> You own your code, domain, and data.
-            </li>
-            <li>
-              <strong className="text-text">Lifetime support:</strong> Any project built with us receives ongoing monitoring, bug fixes, content updates, and small feature changes for free.
+              <strong className="text-text">Finance Department:</strong> Handles clear INR pricing, proposals, billing, and transparent project estimates.
             </li>
           </ul>
         </div>
       </section>
 
-      {/* 3. LEADERSHIP */}
+      {/* 3. OUR PROMISE */}
+      <section className="container mx-auto px-6 mb-24 max-w-4xl">
+        <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-6">
+          One-Week Delivery and Lifetime Support
+        </h2>
+        <p className="text-muted leading-relaxed mb-6">
+          Most businesses need their software or website live quickly, and they need someone reliable to maintain it afterward. We deliver standard client projects within a week and stay with you for the long run.
+        </p>
+        <ul className="list-disc pl-5 space-y-3 text-muted leading-relaxed">
+          <li>Monitoring and bug fixes included for life</li>
+          <li>Content updates whenever your business grows or changes</li>
+          <li>Small feature changes handled without monthly retainer fees</li>
+          <li>Full ownership of your code, domain, and data</li>
+        </ul>
+      </section>
+
+      {/* 4. LEADERSHIP */}
       <section className="container mx-auto px-6 mb-24">
         <div className="grid lg:grid-cols-12 gap-12 items-center border-t border-border pt-16">
           <div className="lg:col-span-7">
@@ -101,14 +114,14 @@ const About = () => {
             <p className="text-sm font-medium text-muted mb-6">Founder, CEO &amp; CTO, Tech By Yug</p>
             <div className="space-y-4 text-muted leading-relaxed">
               <p>
-                Yug Patel leads engineering and product delivery at Tech By Yug, working hands-on across web platforms, mobile apps, AI workflows, APIs, and databases.
+                Yug Patel leads Tech By Yug as Founder, CEO, and CTO from Surat, Gujarat, overseeing engineering, client delivery, and product architecture across web, software, and AI systems.
               </p>
               <p>
-                Recent work includes{' '}
+                Explore our flagship system{' '}
                 <Link to="/projects" className="text-text underline hover:text-primary transition-colors">
                   APIS AI
-                </Link>
-                , a connected operations and automation platform.
+                </Link>{' '}
+                to see how we combine AI, automation, and connected software.
               </p>
             </div>
           </div>
@@ -126,13 +139,13 @@ const About = () => {
         </div>
       </section>
 
-      {/* 4. CTA */}
+      {/* 5. CTA */}
       <section className="container mx-auto px-6 text-center max-w-2xl border-t border-border pt-16">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tighter text-text mb-6">
           Ready to Start a Project?
         </h2>
         <p className="text-lg text-muted mb-10 leading-relaxed">
-          Tell us what you need built or review our starting packages.
+          Tell us what you need built or review our starting packages in INR.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link

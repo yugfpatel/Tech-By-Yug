@@ -17,12 +17,12 @@ const About = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mb-6">Built With Purpose.</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mb-6">A Dedicated Team. Built to Deliver.</h2>
             <p className="text-muted text-xl leading-relaxed mb-6">
-              Tech By Yug is a technology company focused on building practical software, AI solutions and digital systems that solve real business problems.
+              Tech By Yug is a technology agency in Surat, Gujarat, working across AI automation, software development, websites, and custom AI solutions.
             </p>
             <p className="text-muted text-xl leading-relaxed mb-10">
-              We build practical technology that makes businesses simpler, smarter, and easier to run, backed by lifetime support on every project.
+              Led by Founder, CEO and CTO Yug Patel, our Technology, Execution, and Finance departments work together to deliver client projects within a week and provide lifetime support on everything we build.
             </p>
             
             <Link 

@@ -29,7 +29,7 @@ const Hero = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-muted mb-12 leading-relaxed max-w-prose">
-            Tech By Yug builds software, AI solutions and digital systems that help businesses work smarter, automate operations and grow faster.
+            Tech By Yug is a technology agency based in Surat, Gujarat. We build websites, custom software, and AI automation for businesses, delivered within a week and backed by lifetime support.
           </p>
           
           <div className="flex flex-col sm:flex-row items-start gap-4">
