@@ -298,10 +298,10 @@ const Contact = () => {
                     className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors appearance-none rounded-none cursor-pointer"
                   >
                     <option value="" disabled>Select a budget range (INR)</option>
-                    <option value="Under ₹15,000">Under ₹15,000</option>
-                    <option value="₹15,000 to ₹35,000">₹15,000 to ₹35,000</option>
-                    <option value="₹35,000 to ₹75,000">₹35,000 to ₹75,000</option>
-                    <option value="₹75,000+">₹75,000+</option>
+                    <option value="Under ₹5,000">Under ₹5,000</option>
+                    <option value="₹5,000 to ₹12,000">₹5,000 to ₹12,000</option>
+                    <option value="₹12,000 to ₹20,000">₹12,000 to ₹20,000</option>
+                    <option value="₹20,000 to ₹25,000">₹20,000 to ₹25,000</option>
                   </select>
                 </div>
 

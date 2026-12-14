@@ -2,7 +2,7 @@ export const pricingData = {
   mainPackages: [
     {
       name: 'Starter',
-      price: '₹7,999+',
+      price: '₹4,999+',
       description: 'For small businesses getting started online.',
       features: [
         '3 to 5 page responsive website',
@@ -20,7 +20,7 @@ export const pricingData = {
     },
     {
       name: 'Growth',
-      price: '₹29,999+',
+      price: '₹12,999+',
       description: 'For businesses ready for a complete digital system.',
       isPopular: true,
       features: [
@@ -42,7 +42,7 @@ export const pricingData = {
     },
     {
       name: 'Custom',
-      price: '₹59,999+',
+      price: '₹21,999+',
       description: 'For businesses and startups that need custom software, AI, or complex systems.',
       features: [
         'Custom web applications',
@@ -66,23 +66,23 @@ export const pricingData = {
   aiServices: [
     {
       name: 'AI Integration',
-      price: '₹9,999+',
+      price: '₹5,999+',
       description: 'Connect AI capabilities to an existing website, application, or workflow.',
     },
     {
       name: 'AI Automation',
-      price: '₹19,999+',
+      price: '₹11,999+',
       description: 'Automate repetitive business workflows using AI, APIs, and integrations.',
     },
     {
       name: 'Custom AI Solution',
-      price: '₹49,999+',
+      price: '₹19,999+',
       description: 'Custom AI systems designed around a specific business requirement.',
     },
   ],
   mobile: {
     title: 'Mobile App Development',
-    price: 'Starting at ₹49,999+',
+    price: 'Starting at ₹19,999+',
     description: 'Custom Android, iOS, or cross-platform applications built around your requirements.',
     note: 'Complex applications are quoted separately based on features, integrations, and platform requirements.',
   },
