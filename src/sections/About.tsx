@@ -2,8 +2,11 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { useIsDesktopPointer } from '../hooks/useIsDesktopPointer';
 
 const About = () => {
+  const isDesktopPointer = useIsDesktopPointer();
+
   return (
     <section id="about" className="py-32 border-t border-border">
       <div className="container mx-auto px-6">
@@ -40,7 +43,9 @@ const About = () => {
             <img 
               src="/yug-patel.jpg" 
               alt="Yug Patel, Founder of Tech By Yug" 
-              className="absolute inset-0 w-full h-full object-cover object-top [@media(hover:hover)_and_(pointer:fine)]:grayscale [@media(hover:hover)_and_(pointer:fine)]:hover:grayscale-0 transition-all duration-700"
+              className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
+                isDesktopPointer ? 'grayscale hover:grayscale-0' : ''
+              }`}
             />
             <div className="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-colors duration-700 pointer-events-none" />
           </motion.div>
