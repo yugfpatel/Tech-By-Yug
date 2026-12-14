@@ -3,27 +3,86 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <link rel="icon" type="image/png" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#000000" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
     <title>Tech By Yug — Technology. Built for Business.</title>
     <meta name="description" content="Tech By Yug builds AI solutions, custom software, websites, mobile applications and business automation systems." />
-    
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://techbyyug.me/" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tech By Yug" />
+    <meta property="og:url" content="https://techbyyug.me/" />
     <meta property="og:title" content="Tech By Yug — Technology. Built for Business." />
     <meta property="og:description" content="Tech By Yug builds AI solutions, custom software, websites, mobile applications and business automation systems." />
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:title" content="Tech By Yug — Technology. Built for Business." />
-    <meta property="twitter:description" content="Tech By Yug builds AI solutions, custom software, websites, mobile applications and business automation systems." />
+    <meta property="og:image" content="https://techbyyug.me/logo.png" />
+    <meta property="og:image:alt" content="Tech By Yug logo" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tech By Yug — Technology. Built for Business." />
+    <meta name="twitter:description" content="Tech By Yug builds AI solutions, custom software, websites, mobile applications and business automation systems." />
+    <meta name="twitter:image" content="https://techbyyug.me/logo.png" />
+    <meta name="twitter:image:alt" content="Tech By Yug logo" />
+
+    <!-- Structured Data: Local Business / Professional Service & Website -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["ProfessionalService", "LocalBusiness"],
+            "@id": "https://techbyyug.me/#business",
+            "name": "Tech By Yug",
+            "url": "https://techbyyug.me",
+            "logo": "https://techbyyug.me/logo.png",
+            "image": "https://techbyyug.me/logo.png",
+            "description": "Tech By Yug builds AI solutions, custom software, websites, mobile applications and business automation systems.",
+            "founder": {
+              "@type": "Person",
+              "name": "Yug Patel"
+            },
+            "email": "mailto:yugfpatel@gmail.com",
+            "telephone": "+91-92742-77177",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            },
+            "areaServed": "Worldwide",
+            "priceRange": "$$",
+            "serviceType": [
+              "AI & Automation",
+              "Custom Software Development",
+              "Web Development",
+              "Mobile App Development",
+              "Business Automation"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://techbyyug.me/#website",
+            "url": "https://techbyyug.me",
+            "name": "Tech By Yug",
+            "publisher": {
+              "@id": "https://techbyyug.me/#business"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>

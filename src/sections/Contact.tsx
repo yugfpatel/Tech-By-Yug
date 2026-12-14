@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, MessageSquare } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { legalConfig } from '../data/legal';
+
+const WHATSAPP_NUMBER = '919274277177';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -17,17 +19,13 @@ const Contact = () => {
   });
 
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitError, setSubmitError] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
+  const [whatsappUrl, setWhatsappUrl] = useState('');
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
     if (errors[e.target.name]) {
       setErrors({ ...errors, [e.target.name]: '' });
-    }
-    if (submitError) {
-      setSubmitError(null);
     }
   };
 
@@ -65,11 +63,27 @@ const Contact = () => {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (isSubmitting) return;
+  const buildWhatsAppUrl = () => {
+    const lines = [
+      `Hi Yug, I'd like to discuss a project.`,
+      '',
+      `*Name:* ${formData.name.trim()}`,
+      `*Email:* ${formData.email.trim()}`,
+      formData.phone.trim() ? `*Phone:* ${formData.phone.trim()}` : null,
+      formData.company.trim() ? `*Company:* ${formData.company.trim()}` : null,
+      `*Service:* ${formData.service}`,
+      formData.budget ? `*Budget:* ${formData.budget}` : null,
+      '',
+      `*Project Details:*`,
+      formData.description.trim(),
+    ].filter((line): line is string => line !== null);
 
-    // Honeypot check: silently succeed for automated bots
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+
     if (formData._gotcha) {
       setSubmitted(true);
       return;
@@ -77,43 +91,10 @@ const Contact = () => {
 
     if (!validate()) return;
 
-    setIsSubmitting(true);
-    setSubmitError(null);
-
-    try {
-      const payload = {
-        name: formData.name.trim(),
-        email: formData.email.trim(),
-        phone: formData.phone.trim(),
-        company: formData.company.trim(),
-        service: formData.service,
-        description: formData.description.trim(),
-        budget: formData.budget,
-      };
-
-      const response = await fetch('https://formspree.io/f/mljdjgng', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-        body: JSON.stringify(payload),
-      });
-
-      if (response.ok) {
-        setSubmitted(true);
-      } else {
-        setSubmitError(
-          `We couldn't submit your inquiry right now. Please try again or email us directly at ${legalConfig.contactEmail}.`
-        );
-      }
-    } catch {
-      setSubmitError(
-        `Network error while sending your inquiry. Please check your connection or email ${legalConfig.contactEmail}.`
-      );
-    } finally {
-      setIsSubmitting(false);
-    }
+    const url = buildWhatsAppUrl();
+    setWhatsappUrl(url);
+    setSubmitted(true);
+    window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -130,9 +111,26 @@ const Contact = () => {
               Have a Problem <br/>
               <span className="text-muted">Worth Solving?</span>
             </h2>
-            <p className="text-lg text-muted leading-relaxed max-w-md">
-              Tell us what you're trying to build, automate or improve. Let's turn the idea into technology that works.
+            <p className="text-lg text-muted leading-relaxed max-w-md mb-8">
+              Tell us what you're trying to build, automate or improve. Your details will open directly in WhatsApp so we can reply right away.
             </p>
+            <div className="flex flex-col gap-3 text-sm text-muted">
+              <a
+                href={`https://wa.me/${WHATSAPP_NUMBER}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-text hover:text-primary transition-colors w-fit"
+              >
+                <MessageSquare size={16} />
+                WhatsApp: +91 92742 77177
+              </a>
+              <a
+                href={`mailto:${legalConfig.contactEmail}`}
+                className="hover:text-text transition-colors w-fit"
+              >
+                Email: {legalConfig.contactEmail}
+              </a>
+            </div>
           </motion.div>
 
           <motion.div
@@ -142,9 +140,31 @@ const Contact = () => {
             className="lg:col-span-6 lg:col-start-7"
           >
             {submitted ? (
-              <div className="p-8 border border-border bg-background" role="status" aria-live="polite">
-                <h3 className="text-2xl font-semibold mb-4">Request Received</h3>
-                <p className="text-muted">Thank you for reaching out. A member of our team will review your project details and get back to you shortly.</p>
+              <div className="p-8 border border-border bg-background space-y-6" role="status" aria-live="polite">
+                <h3 className="text-2xl font-semibold">Opening WhatsApp</h3>
+                <p className="text-muted leading-relaxed">
+                  Your project inquiry has been formatted for WhatsApp. If WhatsApp didn't open automatically, click below to send your message.
+                </p>
+                <div className="flex flex-wrap items-center gap-4">
+                  {whatsappUrl && (
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-black text-sm font-semibold rounded-full hover:bg-primary-hover transition-colors"
+                    >
+                      Open WhatsApp
+                      <ArrowRight size={16} />
+                    </a>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setSubmitted(false)}
+                    className="px-6 py-3 bg-surface border border-border text-text text-sm font-medium rounded-full hover:border-muted transition-colors"
+                  >
+                    Edit Details
+                  </button>
+                </div>
               </div>
             ) : (
               <form onSubmit={handleSubmit} noValidate className="space-y-6">
@@ -174,7 +194,7 @@ const Contact = () => {
                       value={formData.name}
                       onChange={handleChange}
                       className={`w-full bg-background border-b ${errors.name ? 'border-red-500' : 'border-border'} px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors`}
-                      placeholder="John Doe"
+                      placeholder="Your name"
                     />
                     {errors.name && <p id="name-error" className="mt-1.5 text-xs text-red-400">{errors.name}</p>}
                   </div>
@@ -191,7 +211,7 @@ const Contact = () => {
                       value={formData.email}
                       onChange={handleChange}
                       className={`w-full bg-background border-b ${errors.email ? 'border-red-500' : 'border-border'} px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors`}
-                      placeholder="john@example.com"
+                      placeholder="you@company.com"
                     />
                     {errors.email && <p id="email-error" className="mt-1.5 text-xs text-red-400">{errors.email}</p>}
                   </div>
@@ -209,7 +229,7 @@ const Contact = () => {
                       value={formData.phone}
                       onChange={handleChange}
                       className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors"
-                      placeholder="+1 (555) 000-0000"
+                      placeholder="+91 98765 43210"
                     />
                   </div>
                   <div>
@@ -223,7 +243,7 @@ const Contact = () => {
                       value={formData.company}
                       onChange={handleChange}
                       className="w-full bg-background border-b border-border px-0 py-3 text-base text-text focus:outline-none focus:border-text transition-colors"
-                      placeholder="Company Name"
+                      placeholder="Your company"
                     />
                   </div>
                 </div>
@@ -285,25 +305,18 @@ const Contact = () => {
                   </select>
                 </div>
 
-                {submitError && (
-                  <div role="alert" className="p-4 border border-red-500/50 bg-red-500/10 text-sm text-red-300">
-                    {submitError}
-                  </div>
-                )}
-
                 <div className="pt-6">
                   <button
                     type="submit"
-                    disabled={isSubmitting}
-                    className="group flex items-center gap-3 text-lg font-medium text-text hover:text-muted disabled:opacity-60 disabled:cursor-not-allowed transition-[color,transform] duration-150 active:scale-[0.98] mb-4"
+                    className="group flex items-center gap-3 text-lg font-medium text-text hover:text-muted transition-[color,transform] duration-150 active:scale-[0.98] mb-4"
                   >
-                    {isSubmitting ? 'Sending Inquiry...' : 'Send Project Inquiry'}
+                    Continue on WhatsApp
                     <span className="p-3 rounded-full bg-primary text-black group-hover:scale-105 group-active:scale-95 transition-transform duration-150">
                       <ArrowRight size={18} />
                     </span>
                   </button>
                   <p className="text-xs text-muted/70">
-                    By submitting this form, you acknowledge that the information you provide will be processed to respond to your inquiry in accordance with our <Link to="/privacy" className="text-muted hover:text-text underline transition-colors">Privacy Policy</Link>.
+                    Clicking above opens WhatsApp with your message pre-filled. View our <Link to="/privacy" className="text-muted hover:text-text underline transition-colors">Privacy Policy</Link>.
                   </p>
                 </div>
               </form>

@@ -1,12 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link, useLocation } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
-  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -17,10 +16,10 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Services', href: '/#services' },
-    { name: 'Projects', href: '/projects' },
-    { name: 'Pricing', href: '/pricing' },
-    { name: 'About', href: '/about' },
+    { name: 'Services', to: '/#services' },
+    { name: 'Projects', to: '/projects' },
+    { name: 'Pricing', to: '/pricing' },
+    { name: 'About', to: '/about' },
   ];
 
   return (
@@ -31,32 +30,32 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav aria-label="Main navigation" className="hidden md:flex items-center gap-8">
           <div className="flex items-center gap-8">
-            {navLinks.map((link) => {
-              return (
-                <a 
-                  key={link.name} 
-                  href={link.href}
-                  className="text-sm font-medium text-muted hover:text-text transition-colors duration-150"
-                >
-                  {link.name}
-                </a>
-              );
-            })}
+            {navLinks.map((link) => (
+              <Link
+                key={link.name}
+                to={link.to}
+                className="text-sm font-medium text-muted hover:text-text transition-colors duration-150"
+              >
+                {link.name}
+              </Link>
+            ))}
           </div>
-          <a 
-            href="/#contact" 
+          <Link
+            to="/#contact"
             className="px-5 py-2.5 bg-primary text-black hover:bg-primary-hover rounded-full text-sm font-medium transition-[background-color,transform] duration-150 active:scale-[0.97]"
           >
             Start a Project
-          </a>
+          </Link>
         </nav>
 
         {/* Mobile Toggle */}
-        <button 
+        <button
+          type="button"
           aria-label="Toggle navigation"
-          className="md:hidden text-text p-2 -mr-2 active:scale-95 transition-transform duration-150" 
+          aria-expanded={isOpen}
+          className="md:hidden text-text p-2 -mr-2 active:scale-95 transition-transform duration-150"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X size={20} /> : <Menu size={20} />}
@@ -73,25 +72,25 @@ const Navbar = () => {
             transition={{ duration: 0.22, ease: [0.23, 1, 0.32, 1] }}
             className="md:hidden overflow-hidden bg-background border-b border-border"
           >
-            <div className="px-6 py-6 flex flex-col gap-6">
+            <nav aria-label="Mobile navigation" className="px-6 py-6 flex flex-col gap-6">
               {navLinks.map((link) => (
-                <a 
-                  key={link.name} 
-                  href={link.href} 
+                <Link
+                  key={link.name}
+                  to={link.to}
                   onClick={() => setIsOpen(false)}
                   className="text-lg font-medium text-muted hover:text-text transition-colors duration-150 active:translate-x-1"
                 >
                   {link.name}
-                </a>
+                </Link>
               ))}
-              <a 
-                href="/#contact" 
+              <Link
+                to="/#contact"
                 onClick={() => setIsOpen(false)}
                 className="mt-4 w-full text-center px-6 py-4 bg-primary text-black hover:bg-primary-hover rounded-lg text-base font-medium transition-[background-color,transform] duration-150 active:scale-[0.97]"
               >
                 Start a Project
-              </a>
-            </div>
+              </Link>
+            </nav>
           </motion.div>
         )}
       </AnimatePresence>

@@ -1,15 +1,28 @@
 import React, { useEffect } from 'react';
 import { legalConfig } from '../data/legal';
+import { SEO } from '../components/SEO';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Data Protection Policy', path: '/data-protection' },
+];
 
 const DataProtection = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Data Protection Policy — Tech By Yug";
   }, []);
 
   return (
-    <div className="bg-background min-h-screen pt-40 pb-20">
+    <div className="bg-background min-h-screen pt-32 pb-20">
+      <SEO
+        title="Data Protection Policy — Tech By Yug"
+        description="Details on how Tech By Yug safeguards personal data and complies with the Digital Personal Data Protection (DPDP) Act."
+        path="/data-protection"
+        breadcrumbs={breadcrumbs}
+      />
       <div className="container mx-auto px-6 max-w-4xl">
+        <Breadcrumbs items={breadcrumbs} className="mb-8" />
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-text mb-8">Data Protection Policy</h1>
         
         <div className="prose prose-invert prose-lg text-muted max-w-none">

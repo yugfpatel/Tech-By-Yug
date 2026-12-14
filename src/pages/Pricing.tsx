@@ -2,15 +2,30 @@ import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { pricingData } from '../data/pricing';
 import { Check, ArrowRight, Zap, Info } from 'lucide-react';
+import { SEO } from '../components/SEO';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Pricing', path: '/pricing' },
+];
 
 const Pricing = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Pricing — Tech By Yug";
   }, []);
 
   return (
-    <div className="bg-background min-h-screen pt-40 pb-20">
+    <div className="bg-background min-h-screen pt-32 pb-20">
+      <SEO
+        title="Pricing — Tech By Yug"
+        description="Transparent starting packages for custom websites, web applications, AI automation, and mobile apps built by Tech By Yug."
+        path="/pricing"
+        breadcrumbs={breadcrumbs}
+      />
+      <div className="container mx-auto px-6 mb-12">
+        <Breadcrumbs items={breadcrumbs} />
+      </div>
       
       {/* 1. PRICING HERO */}
       <section className="container mx-auto px-6 mb-32 text-center max-w-3xl">

@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import { Scene } from '../components/Scene';
+
+const Scene = lazy(() => import('../components/Scene').then((m) => ({ default: m.Scene })));
 
 const Hero = () => {
   return (
@@ -56,7 +57,9 @@ const Hero = () => {
           className="relative h-[50vh] lg:h-[80vh] w-full"
         >
           <div className="absolute inset-0 mask-image-radial-gradient">
-            <Scene />
+            <Suspense fallback={null}>
+              <Scene />
+            </Suspense>
           </div>
         </motion.div>
       </div>

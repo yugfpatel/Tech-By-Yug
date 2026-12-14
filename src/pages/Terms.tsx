@@ -1,15 +1,28 @@
 import React, { useEffect } from 'react';
 import { legalConfig } from '../data/legal';
+import { SEO } from '../components/SEO';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Terms & Conditions', path: '/terms' },
+];
 
 const Terms = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Terms & Conditions — Tech By Yug";
   }, []);
 
   return (
-    <div className="bg-background min-h-screen pt-40 pb-20">
+    <div className="bg-background min-h-screen pt-32 pb-20">
+      <SEO
+        title="Terms & Conditions — Tech By Yug"
+        description="Read the Terms & Conditions governing the use of the Tech By Yug website and technology services."
+        path="/terms"
+        breadcrumbs={breadcrumbs}
+      />
       <div className="container mx-auto px-6 max-w-4xl">
+        <Breadcrumbs items={breadcrumbs} className="mb-8" />
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-text mb-8">Terms & Conditions</h1>
         
         <div className="prose prose-invert prose-lg text-muted max-w-none">

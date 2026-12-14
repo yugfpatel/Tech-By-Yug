@@ -1,0 +1,25 @@
+# Tech By Yug
+
+> Technology. Built for Business.
+
+Tech By Yug is a technology studio founded by Yug Patel that builds custom software, AI solutions, web applications, mobile apps, and business automation systems.
+
+## Core Pages
+
+- [Home](https://techbyyug.me/): Overview of services, engineering process, featured work, and project inquiry form.
+- [Projects](https://techbyyug.me/projects): Case studies including APIS AI, an AI-powered business and connected operations platform.
+- [Pricing](https://techbyyug.me/pricing): Transparent starting packages for websites, web applications, AI automation, and mobile apps.
+- [About](https://techbyyug.me/about): Background, engineering philosophy, and founder profile for Yug Patel.
+
+## Legal & Trust
+
+- [Privacy Policy](https://techbyyug.me/privacy)
+- [Data Protection Policy](https://techbyyug.me/data-protection)
+- [Terms & Conditions](https://techbyyug.me/terms)
+- [Cookie Policy](https://techbyyug.me/cookies)
+
+## Contact
+
+- Website: https://techbyyug.me
+- Email: yugfpatel@gmail.com
+- WhatsApp: +91 92742 77177

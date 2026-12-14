@@ -35,4 +35,27 @@ export default defineConfig({
     tailwindcss(),
     securityHeadersPlugin(),
   ],
+  build: {
+    sourcemap: false,
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            {
+              name: 'react-vendor',
+              test: /node_modules[\\/](react|react-dom|react-router|react-router-dom)[\\/]/,
+            },
+            {
+              name: 'motion-vendor',
+              test: /node_modules[\\/]framer-motion[\\/]/,
+            },
+            {
+              name: 'three-vendor',
+              test: /node_modules[\\/](three|@react-three)[\\/]/,
+            },
+          ],
+        },
+      },
+    },
+  },
 })

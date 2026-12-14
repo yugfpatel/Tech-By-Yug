@@ -1,54 +1,70 @@
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { ProjectHero } from '../components/portfolio/ProjectHero';
 import { ProjectCard } from '../components/portfolio/ProjectCard';
 import { CaseStudy } from '../components/portfolio/CaseStudy';
 import { projects } from '../data/projects';
-import { motion } from 'framer-motion';
+import { SEO } from '../components/SEO';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Projects', path: '/projects' },
+];
 
 const Portfolio = () => {
-  // Ensure page scroll starts at top and set title
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Projects — Tech By Yug";
   }, []);
 
   const flagshipProject = projects[0];
 
   return (
     <>
+      <SEO
+        title="Projects & Case Studies — Tech By Yug"
+        description="Explore Tech By Yug case studies including APIS AI, an AI-powered business automation and connected operations platform."
+        path="/projects"
+        breadcrumbs={breadcrumbs}
+      />
+      <div className="container mx-auto px-6 pt-32 -mb-24 relative z-10">
+        <Breadcrumbs items={breadcrumbs} />
+      </div>
       <ProjectHero />
       <ProjectCard project={flagshipProject} />
       <CaseStudy project={flagshipProject} />
-      
-      {/* Future Projects Section */}
+
       <section className="py-32 border-t border-border bg-surface">
         <div className="container mx-auto px-6">
-          <div className="mb-16">
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tighter mb-4">More Work Coming</h2>
-            <p className="text-xl text-muted">
-              We're building new systems across AI, software, automation and digital infrastructure.
+          <div className="max-w-3xl">
+            <h2 className="text-3xl md:text-5xl font-bold tracking-tighter mb-4">
+              Have a Custom System in Mind?
+            </h2>
+            <p className="text-xl text-muted mb-10 leading-relaxed">
+              We build tailored AI workflows, business software, web platforms, and mobile applications scoped to your exact operational goals.
             </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {['AI Automation', 'Business Software', 'Mobile Applications'].map((category, index) => (
-              <motion.div
-                key={category}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1, duration: 0.5 }}
-                className="h-64 border border-border bg-background p-8 flex flex-col items-start justify-between group"
+            <div className="flex flex-wrap items-center gap-4">
+              <Link
+                to="/#contact"
+                className="inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-black text-sm font-semibold rounded-full hover:bg-primary-hover transition-colors"
               >
-                <span className="text-xs font-mono px-3 py-1.5 bg-surface border border-border text-muted tracking-widest uppercase">
-                  Coming Soon
-                </span>
-                
-                <h3 className="text-2xl font-semibold tracking-tight text-text/50 group-hover:text-text transition-colors">
-                  {category}
-                </h3>
-              </motion.div>
-            ))}
+                Start a Project
+                <ArrowRight size={16} />
+              </Link>
+              <Link
+                to="/pricing"
+                className="px-7 py-3.5 bg-background border border-border text-text text-sm font-medium rounded-full hover:border-muted transition-colors"
+              >
+                View Pricing
+              </Link>
+              <Link
+                to="/about"
+                className="px-7 py-3.5 bg-background border border-border text-text text-sm font-medium rounded-full hover:border-muted transition-colors"
+              >
+                About Tech By Yug
+              </Link>
+            </div>
           </div>
         </div>
       </section>

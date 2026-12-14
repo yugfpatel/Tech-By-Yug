@@ -1,17 +1,30 @@
 import React, { useEffect } from 'react';
 import { useCookieConsent } from '../contexts/CookieConsentContext';
+import { SEO } from '../components/SEO';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Cookie Policy', path: '/cookies' },
+];
 
 const CookiesPage = () => {
   const { openSettings } = useCookieConsent();
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Cookie Policy — Tech By Yug";
   }, []);
 
   return (
-    <div className="bg-background min-h-screen pt-40 pb-20">
+    <div className="bg-background min-h-screen pt-32 pb-20">
+      <SEO
+        title="Cookie Policy — Tech By Yug"
+        description="Understand how Tech By Yug uses essential and optional analytics cookies and how you can manage your preferences."
+        path="/cookies"
+        breadcrumbs={breadcrumbs}
+      />
       <div className="container mx-auto px-6 max-w-4xl">
+        <Breadcrumbs items={breadcrumbs} className="mb-8" />
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-text mb-8">Cookie Policy</h1>
         
         <div className="prose prose-invert prose-lg text-muted max-w-none">

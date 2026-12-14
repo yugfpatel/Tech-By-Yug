@@ -1,15 +1,28 @@
 import React, { useEffect } from 'react';
 import { legalConfig } from '../data/legal';
+import { SEO } from '../components/SEO';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Privacy Policy', path: '/privacy' },
+];
 
 const Privacy = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Privacy Policy — Tech By Yug";
   }, []);
 
   return (
-    <div className="bg-background min-h-screen pt-40 pb-20">
+    <div className="bg-background min-h-screen pt-32 pb-20">
+      <SEO
+        title="Privacy Policy — Tech By Yug"
+        description="Learn how Tech By Yug collects, uses, and protects your personal information in accordance with DPDP compliance."
+        path="/privacy"
+        breadcrumbs={breadcrumbs}
+      />
       <div className="container mx-auto px-6 max-w-4xl">
+        <Breadcrumbs items={breadcrumbs} className="mb-8" />
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-text mb-8">Privacy Policy</h1>
         
         <div className="prose prose-invert prose-lg text-muted max-w-none">
