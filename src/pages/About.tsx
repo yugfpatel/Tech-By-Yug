@@ -168,10 +168,10 @@ const About = () => {
         <div className="grid lg:grid-cols-12 gap-12 items-center bg-surface border border-border p-8 md:p-12">
           <div className="lg:col-span-7">
             <span className="text-xs font-mono text-primary uppercase tracking-widest mb-4 inline-block">
-              Founder-Led Engineering
+              Leadership
             </span>
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-2">Yug Patel</h2>
-            <p className="text-sm font-medium text-muted mb-6">Founder — Tech By Yug</p>
+            <p className="text-sm font-medium text-muted mb-6">Founder, CEO &amp; CTO — Tech By Yug</p>
             <div className="space-y-4 text-muted leading-relaxed">
               <p>
                 When you work with Tech By Yug, you work directly with the engineer building your system—not a layer of account managers.
@@ -189,7 +189,7 @@ const About = () => {
             <div className="aspect-square max-w-sm mx-auto bg-background border border-border relative overflow-hidden group">
               <img
                 src="/yug-patel.jpg"
-                alt="Yug Patel, Founder of Tech By Yug"
+                alt="Yug Patel, Founder, CEO & CTO of Tech By Yug"
                 className={`w-full h-full object-cover object-top transition-all duration-700 ${
                   isDesktopPointer ? 'grayscale group-hover:grayscale-0' : ''
                 }`}

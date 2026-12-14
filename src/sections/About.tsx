@@ -42,7 +42,7 @@ const About = () => {
           >
             <img 
               src="/yug-patel.jpg" 
-              alt="Yug Patel, Founder of Tech By Yug" 
+              alt="Yug Patel, Founder, CEO & CTO of Tech By Yug" 
               className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
                 isDesktopPointer ? 'grayscale hover:grayscale-0' : ''
               }`}
