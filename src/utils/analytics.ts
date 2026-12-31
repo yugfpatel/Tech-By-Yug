@@ -1,5 +1,7 @@
 const GA_MEASUREMENT_ID = 'G-SFLY593HB4';
 const GA_SCRIPT_ID = 'techbyyug-ga-script';
+const GTM_CONTAINER_ID = 'GTM-KGRPG7BX';
+const GTM_SCRIPT_ID = 'techbyyug-gtm-script';
 
 declare global {
   interface Window {
@@ -24,6 +26,15 @@ export function enableAnalytics(): void {
     window.gtag = function gtag(...args: unknown[]) {
       window.dataLayer.push(args);
     };
+  }
+
+  if (!document.getElementById(GTM_SCRIPT_ID)) {
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    const gtmScript = document.createElement('script');
+    gtmScript.id = GTM_SCRIPT_ID;
+    gtmScript.async = true;
+    gtmScript.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_CONTAINER_ID}`;
+    document.head.appendChild(gtmScript);
   }
 
   if (!document.getElementById(GA_SCRIPT_ID)) {
