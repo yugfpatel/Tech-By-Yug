@@ -10,25 +10,31 @@ import Contact from '../sections/Contact';
 import { SEO } from '../components/SEO';
 
 const Home = () => {
-  const { hash } = useLocation();
+  const { hash, pathname } = useLocation();
+  const isContactRoute = pathname === '/contact';
 
   useEffect(() => {
-    if (hash) {
-      const target = document.getElementById(hash.slice(1));
+    const targetId = isContactRoute ? 'contact' : hash ? hash.slice(1) : '';
+    if (targetId) {
+      const target = document.getElementById(targetId);
       if (target) {
         target.scrollIntoView({ behavior: 'smooth' });
         return;
       }
     }
     window.scrollTo(0, 0);
-  }, [hash]);
+  }, [hash, isContactRoute]);
 
   return (
     <>
       <SEO
-        title="Tech By Yug | AI Automation, Web & Software Agency in Surat"
+        title={
+          isContactRoute
+            ? 'Contact Tech By Yug | Start a Project'
+            : 'Tech By Yug | AI Automation, Web & Software Agency in Surat'
+        }
         description="Tech By Yug is an AI automation, software development, and web development agency in Surat, Gujarat. Projects delivered within a week with lifetime support."
-        path="/"
+        path={isContactRoute ? '/contact' : '/'}
       />
       <Hero />
       <Services />

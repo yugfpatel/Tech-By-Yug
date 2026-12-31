@@ -10,7 +10,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^$ /index.md [L]
 
   # 2. Serve pre-rendered static HTML for valid SPA routes without trailing-slash redirect
-  RewriteRule ^(projects|pricing|about|privacy|terms|cookies|data-protection)/?$ /$1/index.html [L]
+  RewriteRule ^(projects|pricing|about|contact|privacy|terms|cookies|data-protection)/?$ /$1/index.html [L]
 
   # 3. Serve existing files and directories directly (including .well-known/mcp/server-card.json)
   RewriteCond %{REQUEST_FILENAME} -f [OR]

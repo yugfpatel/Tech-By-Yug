@@ -15,6 +15,7 @@ const homeBody = `
         <a href="/projects">Projects</a>
         <a href="/pricing">Pricing</a>
         <a href="/about">About</a>
+        <a href="/contact">Contact</a>
         <a href="/#contact">Start a Project</a>
       </nav>
     </header>
@@ -48,7 +49,7 @@ const homeBody = `
         <a href="/about">About</a>
         <a href="/projects">Projects</a>
         <a href="/pricing">Pricing</a>
-        <a href="/#contact">Contact</a>
+        <a href="/contact">Contact</a>
         <a href="/terms">Terms &amp; Conditions</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/data-protection">Data Protection Policy</a>
@@ -100,6 +101,18 @@ const routes = [
       <main>
         <h1>About Tech By Yug</h1>
         <p>Tech By Yug is a technology agency in Surat, Gujarat, India, led by Founder, CEO &amp; CTO Yug Patel. With dedicated Technology, Execution, and Finance departments, we deliver websites, custom software, and AI automation within a week, backed by lifetime support.</p>
+      </main>
+    `,
+  },
+  {
+    route: 'contact',
+    title: 'Contact Tech By Yug | Start a Project',
+    description:
+      'Contact Tech By Yug in Surat, Gujarat for websites, custom software, mobile apps, and AI automation. Email yugfpatel@gmail.com or message +91 92742 77177.',
+    body: `
+      <main>
+        <h1>Contact Tech By Yug</h1>
+        <p>Start a project with Tech By Yug. Email <a href="mailto:yugfpatel@gmail.com">yugfpatel@gmail.com</a> or WhatsApp +91 92742 77177.</p>
       </main>
     `,
   },

@@ -35,6 +35,7 @@ function App() {
                   <Route path="/projects" element={<Portfolio />} />
                   <Route path="/pricing" element={<Pricing />} />
                   <Route path="/about" element={<About />} />
+                  <Route path="/contact" element={<Home />} />
                   <Route path="/terms" element={<Terms />} />
                   <Route path="/privacy" element={<Privacy />} />
                   <Route path="/cookies" element={<CookiesPage />} />

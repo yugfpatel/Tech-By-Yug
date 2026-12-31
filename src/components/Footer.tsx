@@ -49,6 +49,11 @@ const Footer = () => {
                   WhatsApp: +91 92742 77177
                 </a>
               </li>
+              <li>
+                <Link to="/contact" className="hover:text-text transition-colors">
+                  Contact Page
+                </Link>
+              </li>
               <li>Surat, Gujarat, India</li>
               <li>Available for new projects.</li>
             </ul>
