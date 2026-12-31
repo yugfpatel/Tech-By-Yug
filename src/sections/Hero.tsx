@@ -1,10 +1,26 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
 const Scene = lazy(() => import('../components/Scene').then((m) => ({ default: m.Scene })));
 
 const Hero = () => {
+  const [shouldRender3D, setShouldRender3D] = useState(false);
+
+  useEffect(() => {
+    const isDesktop = window.matchMedia('(min-width: 768px)').matches;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isDesktop || prefersReducedMotion) return;
+
+    const loadScene = () => setShouldRender3D(true);
+    if ('requestIdleCallback' in window) {
+      const id = window.requestIdleCallback(loadScene, { timeout: 1500 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const timer = setTimeout(loadScene, 800);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <section id="home" className="relative min-h-[90svh] flex flex-col justify-center pt-20 overflow-hidden bg-background">
       {/* Premium glow and grid */}
@@ -49,17 +65,26 @@ const Hero = () => {
           </div>
         </motion.div>
 
-        {/* 3D Scene Container */}
+        {/* 3D Scene Container with lightweight CSS geometric backdrop */}
         <motion.div 
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="relative h-[50vh] lg:h-[80vh] w-full"
+          transition={{ duration: 0.8, delay: 0.1, ease: [0.23, 1, 0.32, 1] }}
+          className="relative h-[40vh] md:h-[50vh] lg:h-[80vh] w-full flex items-center justify-center"
         >
+          {!shouldRender3D && (
+            <div className="relative w-56 h-56 md:w-72 md:h-72 flex items-center justify-center pointer-events-none" aria-hidden="true">
+              <div className="absolute inset-0 rounded-full border border-white/15 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.16),transparent_65%)]" />
+              <div className="absolute inset-6 rounded-full border border-white/10 rotate-45" />
+              <div className="w-28 h-28 md:w-36 md:h-36 rotate-12 border border-white/25 bg-[linear-gradient(135deg,rgba(255,255,255,0.14),rgba(255,255,255,0.02))]" />
+            </div>
+          )}
           <div className="absolute inset-0 mask-image-radial-gradient">
-            <Suspense fallback={null}>
-              <Scene />
-            </Suspense>
+            {shouldRender3D && (
+              <Suspense fallback={null}>
+                <Scene />
+              </Suspense>
+            )}
           </div>
         </motion.div>
       </div>

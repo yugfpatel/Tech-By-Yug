@@ -1,0 +1,39 @@
+# Tech By Yug — Complete AI & Search Reference
+
+> Technology. Built for Business.
+> Website: https://techbyyug.com
+> Location: Surat, Gujarat, India (Serving clients in India and Worldwide)
+> Founder, CEO & CTO: Yug Patel
+
+## Overview
+
+Tech By Yug is a technology agency that builds AI automation, custom software, websites, mobile applications, and business automation systems. Projects are typically delivered within a week by dedicated Technology, Execution, and Finance departments, and every project includes lifetime support (monitoring, bug fixes, content updates, and small feature changes at no monthly maintenance fee).
+
+## Services
+
+1. **AI & Automation**: AI-powered assistants, agents, and automated workflows that reduce repetitive business work.
+2. **Software Development**: Custom web applications, dashboards, SaaS platforms, APIs, and internal business software.
+3. **Web Development**: Business websites, e-commerce platforms, and modern web experiences.
+4. **Mobile Applications**: Cross-platform and native mobile apps designed around real user requirements.
+5. **IT Solutions**: Databases, third-party integrations, cloud infrastructure, deployment, and technical systems.
+6. **Business Automation**: Connecting tools, automating workflows, and turning manual operations into digital systems.
+
+## Pricing Packages (INR, Starting Prices)
+
+- **Starter Website Package — ₹4,999**: Responsive business website, contact/lead capture, mobile optimization, SEO basics, and lifetime support.
+- **Growth Digital System — ₹12,999**: Multi-page web system or web app, custom workflows, third-party integrations, analytics, and lifetime support.
+- **Custom Software & AI — ₹21,999+**: Tailored SaaS/internal software, AI agents or automation pipelines, APIs, database architecture, and lifetime support.
+- **AI Integration Add-on — ₹5,999+**: Add AI assistants or workflow automation to existing systems.
+- **Mobile App Development — ₹19,999+**: Cross-platform mobile applications.
+
+## Featured Case Study: APIS AI
+
+- **Platform**: APIS AI — an AI-powered business automation and connected operations platform.
+- **Capabilities**: AI, Automation, IoT, Blockchain integrity, APIs, Database architecture, Payments, and Analytics.
+- **URL**: https://techbyyug.com/projects
+
+## Frequently Asked Questions
+
+- **How fast does Tech By Yug deliver projects?** Standard websites, software, and automation projects are delivered within a week.
+- **What is included in lifetime support?** Lifetime monitoring, bug fixes, content updates, and small feature changes at no monthly maintenance fee.
+- **How can I start a project?** Submit the inquiry form at https://techbyyug.com/#contact, email yugfpatel@gmail.com, or message on WhatsApp at +91 92742 77177.
