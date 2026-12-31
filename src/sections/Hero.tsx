@@ -12,13 +12,24 @@ const Hero = () => {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!isDesktop || prefersReducedMotion) return;
 
-    const loadScene = () => setShouldRender3D(true);
-    if ('requestIdleCallback' in window) {
-      const id = window.requestIdleCallback(loadScene, { timeout: 1500 });
-      return () => window.cancelIdleCallback(id);
+    let loaded = false;
+    const loadScene = () => {
+      if (loaded) return;
+      loaded = true;
+      setShouldRender3D(true);
+      cleanup();
+    };
+
+    const events = ['pointerdown', 'mousemove', 'scroll', 'keydown', 'touchstart'] as const;
+    events.forEach((evt) => window.addEventListener(evt, loadScene, { once: true, passive: true }));
+    const timer = window.setTimeout(loadScene, 5000);
+
+    function cleanup() {
+      events.forEach((evt) => window.removeEventListener(evt, loadScene));
+      window.clearTimeout(timer);
     }
-    const timer = setTimeout(loadScene, 800);
-    return () => clearTimeout(timer);
+
+    return cleanup;
   }, []);
 
   return (
