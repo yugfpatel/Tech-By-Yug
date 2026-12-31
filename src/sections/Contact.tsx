@@ -167,7 +167,16 @@ const Contact = () => {
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} noValidate className="space-y-6">
+              <form
+                onSubmit={handleSubmit}
+                noValidate
+                className="space-y-6"
+                {...({
+                  toolname: 'submit_project_inquiry',
+                  tooldescription:
+                    'Submit a project inquiry to Tech By Yug for websites, custom software, mobile apps, or AI automation.',
+                } as Record<string, string>)}
+              >
                 {/* Honeypot field for spam protection */}
                 <input
                   type="text"

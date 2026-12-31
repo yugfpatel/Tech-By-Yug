@@ -1,10 +1,50 @@
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
-  RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+
+  # 1. Serve Markdown representation when agent requests Accept: text/markdown on homepage
+  RewriteCond %{REQUEST_URI} ^/$
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
+
+  # 2. Serve pre-rendered static HTML for valid SPA routes without trailing-slash redirect
+  RewriteRule ^(projects|pricing|about|privacy|terms|cookies|data-protection)/?$ /$1/index.html [L]
+
+  # 3. Serve existing files and directories directly (including .well-known/mcp/server-card.json)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # 4. Return a real HTTP 404 for missing pages
+  RewriteRule ^ - [R=404,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <Files "index.md">
+    Header set Content-Type "text/markdown; charset=utf-8"
+    Header append Vary "Accept"
+  </Files>
+
+  <Files "server-card.json">
+    Header set Content-Type "application/json; charset=utf-8"
+  </Files>
+
+  <FilesMatch "^(index\.html)?$">
+    Header add Link "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLMs.txt\""
+    Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Markdown\""
+    Header append Vary "Accept"
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  <FilesMatch "\.(png|jpg|jpeg|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
 </IfModule>
 
 <IfModule mod_expires.c>
@@ -17,16 +57,4 @@
   ExpiresByType image/webp "access plus 1 month"
   ExpiresByType image/svg+xml "access plus 1 month"
   ExpiresByType application/manifest+json "access plus 1 week"
-</IfModule>
-
-<IfModule mod_headers.c>
-  <FilesMatch "\.(js|css)$">
-    Header set Cache-Control "public, max-age=31536000, immutable"
-  </FilesMatch>
-  <FilesMatch "\.(png|jpg|jpeg|webp|svg|ico)$">
-    Header set Cache-Control "public, max-age=2592000"
-  </FilesMatch>
-  <FilesMatch "\.(html)$">
-    Header set Cache-Control "no-cache, no-store, must-revalidate"
-  </FilesMatch>
 </IfModule>

@@ -43,6 +43,18 @@ const homeBody = `
       <p>Location: Surat, Gujarat, India (Serving India and Worldwide)</p>
       <p>Email: <a href="mailto:yugfpatel@gmail.com">yugfpatel@gmail.com</a> | WhatsApp: +91 92742 77177</p>
     </section>
+    <footer>
+      <nav aria-label="Footer">
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/#contact">Contact</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/data-protection">Data Protection Policy</a>
+        <a href="/cookies">Cookie Policy</a>
+      </nav>
+    </footer>
   </main>
 `;
 

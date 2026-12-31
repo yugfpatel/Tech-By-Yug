@@ -1,0 +1,39 @@
+{
+  "serverInfo": {
+    "name": "tech-by-yug",
+    "title": "Tech By Yug",
+    "version": "1.0.0",
+    "description": "Technology agency in Surat, Gujarat building AI automation, custom software, websites, and mobile apps."
+  },
+  "name": "tech-by-yug",
+  "version": "1.0.0",
+  "endpoint": "https://techbyyug.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://techbyyug.com/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_agency_info",
+      "description": "Get Tech By Yug agency overview, services, 1-week delivery model, lifetime support, and contact details."
+    },
+    {
+      "name": "get_pricing_packages",
+      "description": "Get transparent starting packages in INR for websites, custom software, AI integration, and mobile apps."
+    },
+    {
+      "name": "submit_project_inquiry",
+      "description": "Submit a project inquiry to Tech By Yug for websites, custom software, mobile apps, or AI automation."
+    }
+  ],
+  "documentation": "https://techbyyug.com/llms.txt"
+}

@@ -1,4 +1,6 @@
-# Tech By Yug — Robots & AI Crawlers Policy
+# Tech By Yug — Robots, Content Signals & AI Crawlers Policy
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
 User-agent: *
 Allow: /
 
