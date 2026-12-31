@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 const PRODUCTION_CSP = [
   "default-src 'self'",
-  "script-src 'self' https://www.googletagmanager.com",
+  "script-src 'self' https://www.googletagmanager.com 'sha256-WFRMLsMGdvJeEZAYZrUympeBpc2cT0AELK1vPulFTTM='",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data: blob: https://www.google-analytics.com",
