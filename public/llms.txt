@@ -6,21 +6,21 @@ Tech By Yug is a technology agency based in Surat, Gujarat, India, led by Founde
 
 ## Core Pages
 
-- [Home](https://techbyyug.me/): Overview of services, engineering process, featured work, and project inquiry form.
-- [Projects](https://techbyyug.me/projects): Case studies including APIS AI, an AI-powered business and connected operations platform.
-- [Pricing](https://techbyyug.me/pricing): Transparent starting packages in INR with lifetime support included.
-- [About](https://techbyyug.me/about): Agency overview, Technology, Execution, and Finance departments, and leadership profile for Yug Patel (Founder, CEO & CTO).
+- [Home](https://techbyyug.com/): Overview of services, engineering process, featured work, and project inquiry form.
+- [Projects](https://techbyyug.com/projects): Case studies including APIS AI, an AI-powered business and connected operations platform.
+- [Pricing](https://techbyyug.com/pricing): Transparent starting packages in INR with lifetime support included.
+- [About](https://techbyyug.com/about): Agency overview, Technology, Execution, and Finance departments, and leadership profile for Yug Patel (Founder, CEO & CTO).
 
 ## Legal & Trust
 
-- [Privacy Policy](https://techbyyug.me/privacy)
-- [Data Protection Policy](https://techbyyug.me/data-protection)
-- [Terms & Conditions](https://techbyyug.me/terms)
-- [Cookie Policy](https://techbyyug.me/cookies)
+- [Privacy Policy](https://techbyyug.com/privacy)
+- [Data Protection Policy](https://techbyyug.com/data-protection)
+- [Terms & Conditions](https://techbyyug.com/terms)
+- [Cookie Policy](https://techbyyug.com/cookies)
 
 ## Contact
 
 - Location: Surat, Gujarat, India
-- Website: https://techbyyug.me
+- Website: https://techbyyug.com
 - Email: yugfpatel@gmail.com
 - WhatsApp: +91 92742 77177

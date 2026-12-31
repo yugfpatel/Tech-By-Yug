@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
-const BASE_URL = 'https://techbyyug.me';
+const BASE_URL = 'https://techbyyug.com';
 const templatePath = path.join(DIST_DIR, 'index.html');
 const template = fs.readFileSync(templatePath, 'utf8');
 

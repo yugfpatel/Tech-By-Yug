@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const SITE_URL = 'https://techbyyug.me';
+const SITE_URL = 'https://techbyyug.com';
 const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
 
 export interface BreadcrumbItem {
