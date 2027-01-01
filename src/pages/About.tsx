@@ -27,7 +27,7 @@ const About = () => {
     <div className="bg-background min-h-screen pt-32 pb-20 overflow-hidden">
       <SEO
         title="About Tech By Yug | AI Automation and Software Agency in Surat"
-        description="Tech By Yug is a Surat-based technology agency led by Founder, CEO and CTO Yug Patel, delivering websites, software, and AI automation within a week with lifetime support."
+        description="Tech By Yug is a Surat-based technology agency led by Founder, CEO & CTO Yug Patel and Co-Founder & CFO Kavi Patel, delivering websites, software, and AI automation within a week with lifetime support."
         path="/about"
         breadcrumbs={breadcrumbs}
       />
@@ -105,35 +105,66 @@ const About = () => {
 
       {/* 4. LEADERSHIP */}
       <section className="container mx-auto px-6 mb-24">
-        <div className="grid lg:grid-cols-12 gap-12 items-center border-t border-border pt-16">
-          <div className="lg:col-span-7">
-            <span className="text-xs font-mono text-primary uppercase tracking-widest mb-4 inline-block">
-              Leadership
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-2">Yug Patel</h2>
-            <p className="text-sm font-medium text-muted mb-6">Founder, CEO &amp; CTO, Tech By Yug</p>
-            <div className="space-y-4 text-muted leading-relaxed">
-              <p>
-                Yug Patel leads Tech By Yug as Founder, CEO, and CTO from Surat, Gujarat, overseeing engineering, client delivery, and product architecture across web, software, and AI systems.
-              </p>
-              <p>
-                Explore our flagship system{' '}
-                <Link to="/projects" className="text-text underline hover:text-primary transition-colors">
-                  APIS AI
-                </Link>{' '}
-                to see how we combine AI, automation, and connected software.
-              </p>
+        <div className="border-t border-border pt-16 space-y-16">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-7">
+              <span className="text-xs font-mono text-primary uppercase tracking-widest mb-4 inline-block">
+                Leadership
+              </span>
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-2">Yug Patel</h2>
+              <p className="text-sm font-medium text-muted mb-6">Founder, CEO &amp; CTO, Tech By Yug</p>
+              <div className="space-y-4 text-muted leading-relaxed">
+                <p>
+                  Yug Patel leads Tech By Yug as Founder, CEO, and CTO from Surat, Gujarat, overseeing engineering, client delivery, and product architecture across web, software, and AI systems.
+                </p>
+                <p>
+                  Explore our flagship system{' '}
+                  <Link to="/projects" className="text-text underline hover:text-primary transition-colors">
+                    APIS AI
+                  </Link>{' '}
+                  to see how we combine AI, automation, and connected software.
+                </p>
+              </div>
+            </div>
+            <div className="lg:col-span-5">
+              <div className="aspect-square max-w-sm mx-auto bg-surface border border-border relative overflow-hidden group">
+                <img
+                  src="/yug-patel.jpg"
+                  alt="Yug Patel, Founder, CEO & CTO of Tech By Yug"
+                  className={`w-full h-full object-cover object-top transition-all duration-700 ${
+                    isDesktopPointer ? 'grayscale group-hover:grayscale-0' : ''
+                  }`}
+                />
+              </div>
             </div>
           </div>
-          <div className="lg:col-span-5">
-            <div className="aspect-square max-w-sm mx-auto bg-surface border border-border relative overflow-hidden group">
-              <img
-                src="/yug-patel.jpg"
-                alt="Yug Patel, Founder, CEO & CTO of Tech By Yug"
-                className={`w-full h-full object-cover object-top transition-all duration-700 ${
-                  isDesktopPointer ? 'grayscale group-hover:grayscale-0' : ''
-                }`}
-              />
+
+          <div className="grid lg:grid-cols-12 gap-12 items-center border-t border-border pt-16">
+            <div className="lg:col-span-7">
+              <span className="text-xs font-mono text-primary uppercase tracking-widest mb-4 inline-block">
+                Leadership
+              </span>
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-text mb-2">Kavi Patel</h2>
+              <p className="text-sm font-medium text-muted mb-6">Co-Founder &amp; CFO, Tech By Yug</p>
+              <div className="space-y-4 text-muted leading-relaxed">
+                <p>
+                  Based in Bardoli, Gujarat, Kavi Patel is studying AIML (Artificial Intelligence &amp; Machine Learning) and serves as Co-Founder and CFO of Tech By Yug.
+                </p>
+                <p>
+                  He leads the Finance Department—overseeing transparent INR pricing, proposals, and billing—while contributing his AIML background to our AI automation initiatives.
+                </p>
+              </div>
+            </div>
+            <div className="lg:col-span-5">
+              <div className="aspect-square max-w-sm mx-auto bg-surface border border-border relative overflow-hidden group">
+                <img
+                  src="/kavi-patel.jpg"
+                  alt="Kavi Patel, Co-Founder & CFO of Tech By Yug"
+                  className={`w-full h-full object-cover object-top transition-all duration-700 ${
+                    isDesktopPointer ? 'grayscale group-hover:grayscale-0' : ''
+                  }`}
+                />
+              </div>
             </div>
           </div>
         </div>

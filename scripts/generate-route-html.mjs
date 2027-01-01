@@ -96,11 +96,11 @@ const routes = [
     route: 'about',
     title: 'About Tech By Yug | AI Automation and Software Agency in Surat',
     description:
-      'Tech By Yug is a Surat-based technology agency led by Founder, CEO and CTO Yug Patel, delivering websites, software, and AI automation within a week with lifetime support.',
+      'Tech By Yug is a Surat-based technology agency led by Founder, CEO & CTO Yug Patel and Co-Founder & CFO Kavi Patel, delivering websites, software, and AI automation within a week with lifetime support.',
     body: `
       <main>
         <h1>About Tech By Yug</h1>
-        <p>Tech By Yug is a technology agency in Surat, Gujarat, India, led by Founder, CEO &amp; CTO Yug Patel. With dedicated Technology, Execution, and Finance departments, we deliver websites, custom software, and AI automation within a week, backed by lifetime support.</p>
+        <p>Tech By Yug is a technology agency in Surat, Gujarat, India, led by Founder, CEO &amp; CTO Yug Patel and Co-Founder &amp; CFO Kavi Patel (based in Bardoli, Gujarat, studying AIML). With dedicated Technology, Execution, and Finance departments, we deliver websites, custom software, and AI automation within a week, backed by lifetime support.</p>
       </main>
     `,
   },

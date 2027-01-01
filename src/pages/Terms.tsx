@@ -143,6 +143,7 @@ const Terms = () => {
               <h2 className="text-2xl font-bold text-text mb-4">12. Contact</h2>
               <p>{legalConfig.companyName}</p>
               <p>Founder, CEO &amp; CTO: {legalConfig.founder}</p>
+              <p>Co-Founder &amp; CFO: {legalConfig.coFounder}</p>
               <p>Email: <a href={`mailto:${legalConfig.contactEmail}`} className="text-text underline hover:text-primary transition-colors">{legalConfig.contactEmail}</a></p>
             </section>
           </div>

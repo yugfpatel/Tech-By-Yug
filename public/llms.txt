@@ -2,14 +2,14 @@
 
 > Technology. Built for Business.
 
-Tech By Yug is a technology agency based in Surat, Gujarat, India, led by Founder, CEO & CTO Yug Patel. With dedicated Technology, Execution, and Finance departments, Tech By Yug builds AI automation, custom software, websites, and mobile applications, delivering projects within a week with lifetime support included.
+Tech By Yug is a technology agency based in Surat, Gujarat, India, led by Founder, CEO & CTO Yug Patel and Co-Founder & CFO Kavi Patel. With dedicated Technology, Execution, and Finance departments, Tech By Yug builds AI automation, custom software, websites, and mobile applications, delivering projects within a week with lifetime support included.
 
 ## Core Pages
 
 - [Home](https://techbyyug.com/): Overview of services, engineering process, featured work, and project inquiry form.
 - [Projects](https://techbyyug.com/projects): Case studies including APIS AI, an AI-powered business and connected operations platform.
 - [Pricing](https://techbyyug.com/pricing): Transparent starting packages in INR (₹4,999 – ₹21,999+) with lifetime support included.
-- [About](https://techbyyug.com/about): Agency overview, Technology, Execution, and Finance departments, and leadership profile for Yug Patel (Founder, CEO & CTO).
+- [About](https://techbyyug.com/about): Agency overview, Technology, Execution, and Finance departments, and leadership profiles for Yug Patel (Founder, CEO & CTO) and Kavi Patel (Co-Founder & CFO).
 
 ## Full AI Context
 

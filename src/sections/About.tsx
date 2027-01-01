@@ -22,7 +22,7 @@ const About = () => {
               Tech By Yug is a technology agency in Surat, Gujarat, working across AI automation, software development, websites, and custom AI solutions.
             </p>
             <p className="text-muted text-xl leading-relaxed mb-10">
-              Led by Founder, CEO and CTO Yug Patel, our Technology, Execution, and Finance departments work together to deliver client projects within a week and provide lifetime support on everything we build.
+              Led by Founder, CEO &amp; CTO Yug Patel and Co-Founder &amp; CFO Kavi Patel, our Technology, Execution, and Finance departments work together to deliver client projects within a week and provide lifetime support on everything we build.
             </p>
             
             <Link 
@@ -38,16 +38,41 @@ const About = () => {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="aspect-square bg-surface border border-border flex items-center justify-center relative overflow-hidden group"
+            className="grid grid-cols-2 gap-4"
           >
-            <img 
-              src="/yug-patel.jpg" 
-              alt="Yug Patel, Founder, CEO & CTO of Tech By Yug" 
-              className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
-                isDesktopPointer ? 'grayscale hover:grayscale-0' : ''
-              }`}
-            />
-            <div className="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-colors duration-700 pointer-events-none" />
+            <div className="bg-surface border border-border overflow-hidden group">
+              <div className="aspect-[4/5] relative overflow-hidden">
+                <img
+                  src="/yug-patel.jpg"
+                  alt="Yug Patel, Founder, CEO & CTO of Tech By Yug"
+                  className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
+                    isDesktopPointer ? 'grayscale hover:grayscale-0' : ''
+                  }`}
+                />
+                <div className="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-colors duration-700 pointer-events-none" />
+              </div>
+              <div className="p-3 border-t border-border">
+                <p className="text-sm font-semibold text-text">Yug Patel</p>
+                <p className="text-xs text-muted">Founder, CEO &amp; CTO</p>
+              </div>
+            </div>
+
+            <div className="bg-surface border border-border overflow-hidden group">
+              <div className="aspect-[4/5] relative overflow-hidden">
+                <img
+                  src="/kavi-patel.jpg"
+                  alt="Kavi Patel, Co-Founder & CFO of Tech By Yug"
+                  className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
+                    isDesktopPointer ? 'grayscale hover:grayscale-0' : ''
+                  }`}
+                />
+                <div className="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-colors duration-700 pointer-events-none" />
+              </div>
+              <div className="p-3 border-t border-border">
+                <p className="text-sm font-semibold text-text">Kavi Patel</p>
+                <p className="text-xs text-muted">Co-Founder &amp; CFO</p>
+              </div>
+            </div>
           </motion.div>
         </div>
       </div>

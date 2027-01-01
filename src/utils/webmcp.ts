@@ -40,6 +40,11 @@ export function registerWebMCPTools(): void {
       tagline: 'Technology. Built for Business.',
       location: 'Surat, Gujarat, India (Serving India and Worldwide)',
       founder: 'Yug Patel (Founder, CEO & CTO)',
+      coFounder: 'Kavi Patel (Co-Founder & CFO)',
+      leadership: [
+        { name: 'Yug Patel', role: 'Founder, CEO & CTO', location: 'Surat, Gujarat' },
+        { name: 'Kavi Patel', role: 'Co-Founder & CFO', location: 'Bardoli, Gujarat', education: 'AIML' },
+      ],
       deliveryTimeline: 'Standard client projects delivered within a week',
       support: 'Lifetime monitoring, bug fixes, content updates, and small feature changes at no monthly fee',
       services: [
