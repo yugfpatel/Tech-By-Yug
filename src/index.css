@@ -20,6 +20,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
     /* Kill tap highlight flash on mobile */
     -webkit-tap-highlight-color: transparent;
   }
@@ -27,6 +28,7 @@
   body {
     background-color: var(--color-background);
     color: var(--color-text);
+    overflow-x: clip;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -53,6 +55,11 @@
     touch-action: manipulation;
     user-select: none;
     -webkit-user-select: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
   }
 }
 

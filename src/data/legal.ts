@@ -3,5 +3,5 @@ export const legalConfig = {
   companyName: 'Tech By Yug',
   founder: 'Yug Patel',
   coFounder: 'Kavi Patel',
-  contactEmail: 'yugfpatel@gmail.com', // Using the real email provided earlier
+  contactEmail: 'info@techbyyug.com',
 };

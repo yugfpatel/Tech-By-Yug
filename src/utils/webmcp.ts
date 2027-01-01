@@ -56,7 +56,7 @@ export function registerWebMCPTools(): void {
         'Business Automation',
       ],
       contact: {
-        email: 'yugfpatel@gmail.com',
+        email: 'info@techbyyug.com',
         whatsapp: '+91 92742 77177',
         website: 'https://techbyyug.com',
       },
@@ -132,7 +132,7 @@ export function registerWebMCPTools(): void {
         body: JSON.stringify(args),
       });
       if (!response.ok) {
-        return { success: false, error: 'Failed to submit inquiry. Please email yugfpatel@gmail.com.' };
+        return { success: false, error: 'Failed to submit inquiry. Please email info@techbyyug.com.' };
       }
       return {
         success: true,

@@ -38,6 +38,6 @@ Every project includes lifetime monitoring, bug fixes, content updates, and smal
 
 ## Contact
 
-- Email: yugfpatel@gmail.com
+- Email: info@techbyyug.com
 - WhatsApp: +91 92742 77177
 - Location: Surat, Gujarat, India

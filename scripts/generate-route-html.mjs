@@ -42,7 +42,7 @@ const homeBody = `
     <section id="contact">
       <h2>Contact Tech By Yug</h2>
       <p>Location: Surat, Gujarat, India (Serving India and Worldwide)</p>
-      <p>Email: <a href="mailto:yugfpatel@gmail.com">yugfpatel@gmail.com</a> | WhatsApp: +91 92742 77177</p>
+      <p>Email: <a href="mailto:info@techbyyug.com">info@techbyyug.com</a> | WhatsApp: +91 92742 77177</p>
     </section>
     <footer>
       <nav aria-label="Footer">
@@ -108,11 +108,11 @@ const routes = [
     route: 'contact',
     title: 'Contact Tech By Yug | Start a Project',
     description:
-      'Contact Tech By Yug in Surat, Gujarat for websites, custom software, mobile apps, and AI automation. Email yugfpatel@gmail.com or message +91 92742 77177.',
+      'Contact Tech By Yug in Surat, Gujarat for websites, custom software, mobile apps, and AI automation. Email info@techbyyug.com or message +91 92742 77177.',
     body: `
       <main>
         <h1>Contact Tech By Yug</h1>
-        <p>Start a project with Tech By Yug. Email <a href="mailto:yugfpatel@gmail.com">yugfpatel@gmail.com</a> or WhatsApp +91 92742 77177.</p>
+        <p>Start a project with Tech By Yug. Email <a href="mailto:info@techbyyug.com">info@techbyyug.com</a> or WhatsApp +91 92742 77177.</p>
       </main>
     `,
   },
@@ -121,7 +121,7 @@ const routes = [
     title: 'Privacy Policy | Tech By Yug',
     description:
       'Learn how Tech By Yug collects, uses, and protects your personal information in accordance with DPDP compliance.',
-    body: `<main><h1>Privacy Policy — Tech By Yug</h1><p>Tech By Yug collects and processes personal information in accordance with the Digital Personal Data Protection (DPDP) Act. Contact: yugfpatel@gmail.com.</p></main>`,
+    body: `<main><h1>Privacy Policy — Tech By Yug</h1><p>Tech By Yug collects and processes personal information in accordance with the Digital Personal Data Protection (DPDP) Act. Contact: info@techbyyug.com.</p></main>`,
   },
   {
     route: 'terms',
@@ -142,7 +142,7 @@ const routes = [
     title: 'Data Protection Policy | Tech By Yug',
     description:
       'Details on how Tech By Yug safeguards personal data and complies with the Digital Personal Data Protection (DPDP) Act.',
-    body: `<main><h1>Data Protection Policy — Tech By Yug</h1><p>Tech By Yug safeguards personal data in accordance with the Digital Personal Data Protection (DPDP) Act of India. Grievance Officer: Yug Patel (yugfpatel@gmail.com).</p></main>`,
+    body: `<main><h1>Data Protection Policy — Tech By Yug</h1><p>Tech By Yug safeguards personal data in accordance with the Digital Personal Data Protection (DPDP) Act of India. Grievance Officer: Yug Patel (info@techbyyug.com).</p></main>`,
   },
 ];
 
