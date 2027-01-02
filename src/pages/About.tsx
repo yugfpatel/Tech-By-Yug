@@ -148,10 +148,10 @@ const About = () => {
               <p className="text-sm font-medium text-muted mb-6">Co-Founder &amp; CFO, Tech By Yug</p>
               <div className="space-y-4 text-muted leading-relaxed">
                 <p>
-                  Based in Bardoli, Gujarat, Kavi Patel is studying AIML (Artificial Intelligence &amp; Machine Learning) and serves as Co-Founder and CFO of Tech By Yug.
+                  Kavi Patel is the Co-Founder and CFO of Tech By Yug. Based in Bardoli, Gujarat, he is studying AIML (Artificial Intelligence and Machine Learning).
                 </p>
                 <p>
-                  He leads the Finance Department—overseeing transparent INR pricing, proposals, and billing—while contributing his AIML background to our AI automation initiatives.
+                  He handles pricing, billing, and finance for client projects, and also works with the team on AI automation.
                 </p>
               </div>
             </div>
